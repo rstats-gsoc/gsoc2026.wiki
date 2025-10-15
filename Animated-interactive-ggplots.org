@@ -52,44 +52,20 @@ For even more related work see [[https://amstat.tandfonline.com/doi/abs/10.1080/
 
 ** GSOC coding project: new animint2 features + gallery
 
-The goal of this GSOC project is to implement new features for
-animint2 in order to
+The goal of this GSOC project is to implement new features for animint2 in order to
 
-- [[https://github.com/animint/animint2/pull/153][layout ggplots in a HTML table]], using rowspan and colspan so that,
-  for example, one plot can be rendered to the left of two plots
-  stacked on top of each other.
-- port the [[https://rcdata.nau.edu/genomic-ml/animint-gallery/][gallery from the NAU rcdata server]] (~50 data viz with links
-  to R source code), to [[https://animint.github.io/gallery/][the new GitHub Pages gallery]]. 
-  This builds on previous work by Nhi Truong in GSOC'24, see related issues/PRs: 
-  - [[https://github.com/animint/gallery/issues/18][issues with some data viz]]
-  - [[https://github.com/animint/gallery/issues/16][data viz won't be ported due to duplication]]
-  - [[https://github.com/animint/gallery/issues/7][data viz which can not be ported due to missing files]]
-  - This task should be relatively easy, but you first need to make a
-    plan/list of data viz which have already been ported, and to do
-    that you need to carefully examine the data viz in the old and new
-    galleries.
-- automatic generation of interaction prompts. It would be great to
-  have a little question mark (?) icon next to each plot, when
-  clicked, we show bullet points that list what interactions are
-  possible with this plot. One bullet point per clickSelects. For
-  example, "Click point to select country" or "Click rect to select
-  year."  use [[https://github.com/animint/animint2/pull/164][driver.js]] to make a guided tour of possible interactions.
-- animint(video="http://...") shows link to video which shows typical interactions. create video for each viz in gallery, then redo each viz, adding video link to each one. [[https://github.com/animint/animint2/issues/151][issue#151]]
-
-An ideal contributor project will also plan to write some tests and
-documentation ([[https://animint.github.io/animint2/articles/animint2.html][vignette]], [[https://animint.github.io/animint2/][web page]], [[http://kferris10.github.io/AnimintBlog/][blog example 1]], [[https://faye-yufan.github.io/gsoc22-animint/2023-11-04-gsoc23-summary/][blog example 2]]). 
-- tests and bugfix for =geom_abline= which does not render correctly
-  in some situations, for example Kernel space features plot on
-  [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch12-SVM.html][Ch12-SVM]] in Animint2 Manual.
+- [[https://github.com/animint/animint2/issues/252][draw holes in a polygon]], using =geom_polygon(aes(subgroup))=.
 - Previously Faizan implemented updating of axes/legends after
   changing the currently displayed data subset. Currently the
   computations are done in the compiler but there are some
   limitations, so it would be preferable to move the computations to
   the renderer. See issue, [[https://github.com/animint/animint2/issues/48][move scale range calculation to renderer]].
+
+An ideal contributor project will also plan to write some tests and
+documentation ([[https://animint.github.io/animint2/articles/animint2.html][vignette]], [[https://animint.github.io/animint2/][web page]], [[http://kferris10.github.io/AnimintBlog/][blog example 1]], [[https://faye-yufan.github.io/gsoc22-animint/2023-11-04-gsoc23-summary/][blog example 2]]).
 - fixing any of the [[https://github.com/tdhock/animint2/issues][other issues]].
 
-Any other ideas for improving Animint are welcome, as long as they can
-fit in the 3-month coding time frame.
+Any other ideas for improving Animint are welcome, as long as they can fit in the 3-month coding time frame.
 
 ** Expected impact
 
@@ -160,4 +136,3 @@ be selected.
 
 Contributors, please post a link to your test results here.
 - Your name, your solution here
-- Tarun Choudhary, [[https://github.com/busttech/test-solutions-of-animint][Easy]]           ,  [[https://github.com/busttech/test-solutions-of-animint][Medium-test-Solution]]
