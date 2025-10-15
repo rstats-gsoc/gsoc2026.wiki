@@ -47,7 +47,7 @@ packages that provide interactivity and/or animation are
   types (animint2 uses the multi-layered grammar of graphics so is not
   limited to pre-defined plot types).
 For even more related work see [[https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2018.1513367?journalCode=ucgs20][The animint JCGS paper by Sievert et al
-(2018)]], the [[http://cran.r-project.org/web/views/Graphics.html][Graphics]] and [[http://cran.r-project.org/web/views/WebTechnologies.html][Web technologies]] task views on CRAN, and
+(2018)]], the [[https://cran.r-project.org/web/views/DynamicVisualizations.html][Dynamic Visualizations]] and [[http://cran.r-project.org/web/views/WebTechnologies.html][Web technologies]] task views on CRAN, and
 [[http://www.cs.ubc.ca/group/infovis/resources.shtml][Visualization design resources from the UBC InfoVis Group]].
 
 ** GSOC coding project: new animint2 features + gallery
