@@ -6,13 +6,14 @@ visualizations on the web, using ggplot syntax and two new keywords:
   corresponds to the selected value of *variable* will be shown.
 - *clickSelects=variable* means that clicking a plot element will
   change the currently selected value of *variable*.
-Toby Dylan Hocking initiated the project in 2013, and Susan VanderPlas
-(2013), Carson Sievert (2014), Tony Tsai (2015), Kevin Ferris (2015),
-Faizan Khan (2016-2017), Vivek Kumar (2018), Himanshu Singh (2020),
-Yufan Fei (2022-2023), and Jocelyn Chen (2023) have provided important
-contributions during previous GSOC projects.
+Toby Dylan Hocking initiated the project in 2013. Contributors during
+previous GSOC projects are Susan VanderPlas (2013), Carson Sievert
+(2014), Tony Tsai (2015), Kevin Ferris (2015), Faizan Khan
+(2016-2017), Vivek Kumar (2018), Himanshu Singh (2020), Yufan Fei
+(2022-2023), Jocelyn Chen (2023), Siddesh Deodhar (2024), Suhaani
+Agarwal (2025), Biplab Sutradhar (2025).
 
-[[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch02-ggplot2.html][The animint2 manual]] is the definitive reference on how to design data
+[[https://animint-manual-en.netlify.app/ch02/][The animint2 manual]] is the definitive reference on how to design data
 visualizations using animint2.
 
 ** Related work
@@ -96,7 +97,7 @@ Do one or several --- doing more hard tests makes you more likely to
 be selected.
 - Easy: do one of the exercises listed in one of the chapters of the
   animint2 Manual, and upload your visualization to the web using
-  [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch05-sharing.html#pages][animint2pages]].
+  [[https://animint-manual-en.netlify.app/ch05/#pages][animint2pages]]
   Include a link to your rendered data viz along with
   your R source code. Even better: use animint2 to visualize some data
   from your domain of expertise. Show an example of an error that you
@@ -122,14 +123,14 @@ be selected.
     grad.desc() example the plot list should be something like
     list(contour=ggplot(), objective=ggplot(),
     time=list(variable="iteration", ms=2000)).
-- Medium-hard: first [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch05-sharing.html#gallery][read about how to create a new gallery]], then
+- Medium-hard: first [[https://animint-manual-en.netlify.app/ch05/#gallery][read about how to create a new gallery]], then
   create one that organizes all of the data viz from the
   [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][Ports
   of animation examples]] page.
 - Hard: write a [[https://github.com/tdhock/animint/wiki/Testing][testthat unit test]] based on one of your Animint
   visualizations. Fork animint and add a renderer test (using
   animint2HTML) to tests/testthat/test-renderer-YOUR-TEST.R, then
-  send us a Pull Request. Upload a screencast to youtube that shows
+  send us a Pull Request. Upload a screencast to Vimeo that shows
   you executing your test from the R command line (make sure to show
   two windows, a remote-controlled browser window rendering the data
   viz, and the R script/terminal that executes the test code).
