@@ -37,9 +37,8 @@ packages that provide interactivity and/or animation are
   capabilities (animint2 does not need a shiny server). Like
   [[https://github.com/vegawidget/vegawidget][vegawidget]]/[[https://github.com/hrbrmstr/vegalite][vegalite]] it uses [[https://github.com/trifacta/vega][Vega]] but does not support the
   interactive clickSelects/showSelected keywords (animint2 does).
-- [[https://plotly-r.com/client-side-linking.html][plotly]] supports client-side interactions without a shiny server, but
-  does not support the interactive clickSelects/showSelected keywords
-  (animint2 does).
+- [[https://plotly-r.com/client-side-linking.html][plotly]] supports client-side interactions without a shiny server, but does not support the interactive clickSelects/showSelected keywords (animint2 does).
+  The [[https://web.archive.org/web/20250827141658/https://plotly-r.com/performance][plotly performance page]] does not mention chunking (animint2 supports dividing input data into smaller TSV files, so the user only has to download data that is clicked on).
 - [[https://github.com/great-northern-diver/loon][loon]] provides interactive graphics using the tcltk R package, and is
   great for exploratory graphics, but does not support the interactive
   clickSelects/showSelected keywords (animint2 does).
