@@ -63,6 +63,7 @@ The goal of this GSOC project is to implement new features for animint2 in order
   computations are done in the compiler but there are some
   limitations, so it would be preferable to move the computations to
   the renderer. See issue, [[https://github.com/animint/animint2/issues/48][move scale range calculation to renderer]].
+- Compute stats/positions in JavaScript, after applying showSelected. Currently stats/positions are not used, and [[https://github.com/animint/animint2/issues/158][there is an issue for removing them from the documentation to avoid confusion]]. Some stats like sum or mean could be interesting to implement with multiple selection variables, like how `geom_label_aligned` adjusts label positions after showSelected variables are applied.
 
 An ideal contributor project will also plan to write some tests and
 documentation ([[https://animint.github.io/animint2/articles/animint2.html][vignette]], [[https://animint.github.io/animint2/][web page]], [[http://kferris10.github.io/AnimintBlog/][blog example 1]], [[https://faye-yufan.github.io/gsoc22-animint/2023-11-04-gsoc23-summary/][blog example 2]]).
