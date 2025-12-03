@@ -48,6 +48,7 @@ packages that provide interactivity and/or animation are
   limited to pre-defined plot types).
 - [[https://altair-viz.github.io/user_guide/large_datasets.html][altair]] is a python package which provides similar functionality as animint2, but its compiler lacks chunking (dividing input data into smaller TSV files, so the user only has to download data that is clicked on).
   JupyterChart widget can be used with altair for a similar effect, as long as server with Python kernel is available (animint2 does not require any special server, so can be deployed to any static webserver like GitHub Pages).
+- [[https://support.posit.co/hc/en-us/articles/217592947-What-are-the-limits-of-the-shinyapps-io-Free-plan][5 shiny apps hosted for free]] on shinyapps.io, whereas unlimited number of animints hosted for free on GitHub Pages (max 1GB data for each).
 For even more related work see [[https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2018.1513367?journalCode=ucgs20][The animint JCGS paper by Sievert et al
 (2018)]], the [[https://cran.r-project.org/web/views/DynamicVisualizations.html][Dynamic Visualizations]] and [[http://cran.r-project.org/web/views/WebTechnologies.html][Web technologies]] task views on CRAN, and
 [[http://www.cs.ubc.ca/group/infovis/resources.shtml][Visualization design resources from the UBC InfoVis Group]].
