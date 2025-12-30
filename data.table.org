@@ -42,5 +42,5 @@ this page, then contact the following mentors:
 Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
 
-1. * Ayush Singh, [Issue #5039](https://github.com/Rdatatable/data.table/issues/5039) and [Issue #6512](https://github.com/Rdatatable/data.table/issues/6512), [PR #7554](https://github.com/Rdatatable/data.table/pull/7554) and [PR #7549](https://github.com/Rdatatable/data.table/pull/7549)
+1. * Ayush Singh, [[https://github.com/Rdatatable/data.table/issues/5039][Issue #5039]] and [[https://github.com/Rdatatable/data.table/issues/6512][Issue #6512]], [[https://github.com/Rdatatable/data.table/pull/7554][PR #7554]] and [[https://github.com/Rdatatable/data.table/pull/7549][PR #7549]]
 
