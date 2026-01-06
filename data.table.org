@@ -42,6 +42,7 @@ this page, then contact the following mentors:
 Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
 
-1. * Ayush Singh, [[https://github.com/Rdatatable/data.table/issues/5039][Issue #5039]] and [[https://github.com/Rdatatable/data.table/issues/6512][Issue #6512]], [[https://github.com/Rdatatable/data.table/pull/7554][PR #7554]] and [[https://github.com/Rdatatable/data.table/pull/7549][PR #7549]]
-2. * Manmita Das, ([[https://github.com/Rdatatable/data.table/issues/2606][Issue #2606]] → [[https://github.com/Rdatatable/data.table/pull/7568][PR #7568]]) and [[https://github.com/Rdatatable/data.table/issues/3611][Issue #3611]] → [[https://github.com/Rdatatable/data.table/pull/7567][PR #7567]])
+
+- Ayush Singh, [[https://github.com/Rdatatable/data.table/issues/5039][Issue #5039]] and [[https://github.com/Rdatatable/data.table/issues/6512][Issue #6512]], [[https://github.com/Rdatatable/data.table/pull/7554][PR #7554]] and [[https://github.com/Rdatatable/data.table/pull/7549][PR #7549]]
+- Manmita Das, ([[https://github.com/Rdatatable/data.table/issues/2606][Issue #2606]] → [[https://github.com/Rdatatable/data.table/pull/7568][PR #7568]]) and ([[https://github.com/Rdatatable/data.table/issues/3611][Issue #3611]] → [[https://github.com/Rdatatable/data.table/pull/7567][PR #7567]])
 
