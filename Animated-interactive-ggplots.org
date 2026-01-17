@@ -144,4 +144,6 @@ Contributors, please post a link to your test results here.
 Aviral Sapra -- [[https://AviraL0013.github.io/worldbank-viz][worldbank-Visualisation]] -- [[https://github.com/AviraL0013/worldbank-viz/tree/gh-pages][worldbank-Github]]
 Aviral Sapra -- [[https://AviraL0013.github.io/student-performance-viz][student-performance-Visualisation]] -- [[https://github.com/AviraL0013/student-performance-viz/tree/gh-pages][student-performance-Github]]
 
+Aakriti Kushwaha – worldbank-Visualisation – [GitHub repo link](https://github.com/aakritixyz/worldbank-animint)
+
 
