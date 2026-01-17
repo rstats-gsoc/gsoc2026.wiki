@@ -143,3 +143,10 @@ Contributors, please post a link to your test results here.
 - Your name, your solution here
 Aviral Sapra -- [[https://AviraL0013.github.io/worldbank-viz][worldbank-Visualisation]] -- [[https://github.com/AviraL0013/worldbank-viz/tree/gh-pages][worldbank-Github]]
 Aviral Sapra -- [[https://AviraL0013.github.io/student-performance-viz][student-performance-Visualisation]] -- [[https://github.com/AviraL0013/student-performance-viz/tree/gh-pages][student-performance-Github]]
+
+
+Aakriti Kushwaha -- 
+•Repo link: https://github.com/aakritixyz/RInteractivePlots
+•Rendered HTML plots:
+        •Scatterplot: https://aakritixyz.github.io/RInteractivePlots/scatter_plot.html
+	•Histogram: https://aakritixyz.github.io/RInteractivePlots/histogram_plot.html
