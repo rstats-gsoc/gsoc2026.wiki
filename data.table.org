@@ -22,7 +22,7 @@ It would be easier for me if a student approached and said something like :
 -  "I want to close 100 issues, one per day".  Then maybe I could pick
   the ones where that might be possible.
 -  "I want to work on performance testing / benchmarking"
-- "I want to work on performance testing/ using atime for benchmarking". I will teach on how to use atime to check if reported data.table issues have been fixed.
+- "I want to work on performance testing/ using atime for benchmarking". I will teach on how to use atime to check if reported data.table issues have been fixed. Look at [[https://github.com/tdhock/atime/issues][atime issues]] for a list of ideas.
 
 ** Mentors/tests
 
