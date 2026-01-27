@@ -12,7 +12,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[data.table]]                          | 175 or 350 | Need contributor      | TD Hocking, A Chetia  | C                |
 | [[glmmTMB via RTMB]]                    |        350 | Potential contributor | M Brooks, B Bolker    | C++              |
 | [[torchvision and ecosystem]]           |        350 | Potential contributor | C Regouby             | C++              |
-| [[mlr3huggingface]]                 |        350 | Need contributor      | TD Hocking, S Fischer |                  |
+| [[mlr3hf][mlr3 hugging face]]       |        350 | Need contributor      | TD Hocking, S Fischer |                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
