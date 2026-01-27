@@ -14,7 +14,7 @@ Many computer-vision deep-learning library in python have implemented new models
 - [OpenMMLab mmcv](https://mmcv.readthedocs.io/en/latest/)
 - [Facebookresearch detectron2](https://github.com/facebookresearch/detectron2)
 
-## Details of your coding project
+## GSOC 2026 Coding project : provide the missing C++ features for performance parity 
 
 The contributer task will be, on one hand, the implementation of the the required torchvision performance improvement
 - switching some existing R features to C++ and CUDA (like RPN proposal generation, non-maximum suppression of bounding-boxes, ...) 
