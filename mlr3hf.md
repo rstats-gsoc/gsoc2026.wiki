@@ -1,4 +1,4 @@
-** Background
+## Background
 
 Hugging face hub has a lot of data sets.
 
@@ -6,12 +6,12 @@ mlr3 is a machine learning framework in R in which a data set is represented by 
 
 It would be nice to be able to download data from Hugging face and get a Task.
 
-** Related work /impact
+## Related work /impact
 
 - [hfhub](https://github.com/mlverse/hfhub) is a port of the huggingface_hub python library, for downloading data sets from https://huggingface.co/datasets
 - These are similar to `mlr3oml::otsk()` which also downloads meta-data on columns to use for inputs, outputs, etc. (from OpenML not Hugging Face)
 
-** Details of your coding project
+## Details of your coding project
 
 - new package `mlr3hf`
 - function `htsk()` like `otsk()`
@@ -19,7 +19,7 @@ It would be nice to be able to download data from Hugging face and get a Task.
 - docs in Rd + vignettes
 - tests
 
-** Mentors/tests
+## Mentors/tests
 
 Test 
 - easy: demonstrate how to use otsk() for two classification data sets.
