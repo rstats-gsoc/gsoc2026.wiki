@@ -164,5 +164,5 @@ Contributors, please post a link to your test results here.
 
 
 * Aakriti Kushwaha (Easy Test)
-GitHub: https://github.com/aakritixyz￼
-Easy Test Results: https://github.com/aakritixyz/gfpop-gsoc-easy-tests￼
+GitHub: https://github.com/aakritixyz
+Easy Test Results: https://github.com/aakritixyz/gfpop-gsoc-easy-tests
