@@ -21,7 +21,9 @@ We expect the contributor to fork our package on GitHub and make the following c
 - rewrite Make file
 - rewrite documentation of how users can add functionality `vignettes/hacking.rmd`
 
-Tests will be perfomrmed using our built-in unit tests that will expect the forked version to give the same results as the current CRAN version. 
+Tests of correctness will be performed using our built-in unit tests that will expect the forked version to give the same results as the current CRAN version.
+
+Speed comparisons of the old and new version will be performed using large data sets that M Brooks has, including spatial and temporal correlation. 
 
 If extra time remains, the contributor could make a new version of the [selfisher package](https://github.com/mebrooks/selfisher) which is specifically developed for fisheries gear selectivity models. It was created by forking `glmmTMB` in 2017 and rewriting the model formulas. Since forking, the two packages have diverged immensely. It would be ideal to set up the new `selfisher` fork in a way that facilitates `glmmTMB` developments to be easily ported over. Then it should be easier to get and maintian`selfisher` on CRAN.
 
