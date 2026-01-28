@@ -37,10 +37,11 @@ Contributors, please contact mentors below after completing at least one
 of the tests below.
 
 - EVALUATING MENTOR: Mollie Brooks <molbr@aqua.dtu.dk> is the
-  maintiner of R packages `glmmTMB` and `selfisher`.
+  maintiner of R packages `glmmTMB` and `selfisher`. 
+  She teaches a semester-long course on `RTMB` each spring.
 - Ben Bolker <bbolker@gmail.com> is an expert in R programming,
   and has previous GSOC experience with `lme4` via the
-  RStats community in 2025.
+  RStats community in 2025. Ben is the most active developer of `glmmTMB` and has taught `RTMB`.
 - Kasper Kristensen <kaskr@dtu.dk> is the maintiner of R packages `TMB` and `RTMB`.
 
 
