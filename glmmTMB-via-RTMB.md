@@ -39,6 +39,7 @@ of the tests below.
 - Ben Bolker <bbolker@gmail.com> is an expert in R programming,
   and has previous GSOC experience with `lme4` via the
   RStats community in 2025.
+- Kasper Kristensen <kaskr@dtu.dk> is the maintiner of R packages `TMB` and `RTMB`.
 
 
 ## Tests
