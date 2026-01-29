@@ -34,6 +34,6 @@ this page, then contact the following mentors:
 Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
 
-*  kushjchhajed15-creator: [MY  Gist](https://gist.github.com/kushjchhajed15-creator/92f6dd8ea6ba5ad501a05d919a93393b) (Easy test completed )
+*  kushjchhajed15-creator: [VIEW Gist](https://gist.github.com/kushjchhajed15-creator/92f6dd8ea6ba5ad501a05d919a93393b) (Easy test completed )
 
 
