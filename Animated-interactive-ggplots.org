@@ -144,13 +144,9 @@ Contributors, please post a link to your test results here.
 Aviral Sapra -- [[https://AviraL0013.github.io/worldbank-viz][worldbank-Visualisation]] -- [[https://github.com/AviraL0013/worldbank-viz/tree/gh-pages][worldbank-Github]]
 Aviral Sapra -- [[https://AviraL0013.github.io/student-performance-viz][student-performance-Visualisation]] -- [[https://github.com/AviraL0013/student-performance-viz/tree/gh-pages][student-performance-Github]]
 
-**Aakriti Kushwaha** – Ten Points Test  
-- Demo: https://aakritixyz.github.io/ten-points-animint/  
-- GitHub: https://github.com/aakritixyz/ten-points-animint
+| Aakriti Kushwaha | [Ten Points Test – Demo](https://aakritixyz.github.io/ten-points-animint/) · [GitHub](https://github.com/aakritixyz/ten-points-animint) |
 
-**Aakriti Kushwaha** – WorldBank Visualisation  
-- Demo: https://aakritixyz.github.io/worldbank-animint-test/  
-- GitHub: https://github.com/aakritixyz/worldbank-animint-test  
+| Aakriti Kushwaha | [WorldBank Visualisation – Demo](https://aakritixyz.github.io/worldbank-animint-test/) · [GitHub](https://github.com/aakritixyz/worldbank-animint-test) |
 
 
 
