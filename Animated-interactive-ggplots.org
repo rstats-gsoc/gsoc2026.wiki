@@ -148,8 +148,8 @@ Aakriti Kushwaha – basic-animint-test
 • Demo: https://aakritixyz.github.io/ten-points-animint/
 • GitHub: https://github.com/aakritixyz/ten-points-animint
 
-Aakriti Kushwaha – worldbank-Visualisation
-• Demo: https://aakritixyz.github.io/worldbank-animint-test/
-• GitHub: https://github.com/aakritixyz/worldbank-animint-test
+**Aakriti Kushwaha** – worldbank-Visualisation  
+- [Live Demo](https://aakritixyz.github.io/worldbank-animint-test/)  
+- [GitHub Repository](https://github.com/aakritixyz/worldbank-animint-test)
 
 
