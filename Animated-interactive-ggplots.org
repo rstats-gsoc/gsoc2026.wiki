@@ -148,9 +148,6 @@ Aviral Sapra -- [[https://AviraL0013.github.io/student-performance-viz][student-
 
 | Aakriti Kushwaha | [WorldBank Visualisation – Demo](https://aakritixyz.github.io/worldbank-animint-test/) · [GitHub](https://github.com/aakritixyz/worldbank-animint-test) |
 
-*Prateek Kalwar* ->
-🔗 *Live Project:* 
-[[https://prateek-kalwar-95.github.io/animint2-worldbank/][WorldBank Visualization]]
-💻 *GitHub Repository:*  
-[[https://github.com/prateek-kalwar-95/animint2-worldbank][WorldBank GitHub]]
+
+ - *Prateek Kalwar* -> 🔗 *Live Project:* [[https://prateek-kalwar-95.github.io/animint2-worldbank/][WorldBank Visualization]] 💻 *GitHub Repository:* [[https://github.com/prateek-kalwar-95/animint2-worldbank][WorldBank GitHub]]
 
