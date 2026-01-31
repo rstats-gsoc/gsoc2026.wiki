@@ -35,5 +35,6 @@ Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
 
 *  kushjchhajed15-creator: [VIEW Gist](https://gist.github.com/kushjchhajed15-creator/92f6dd8ea6ba5ad501a05d919a93393b) (Easy test completed )
-
+* aksh08022006:[Gist-easy task]:(https://gist.github.com/aksh08022006/2b97bd3d3a6e0ff08e496217d340004e)
+[Gist-hard task]:(https://gist.github.com/aksh08022006/6242537b1a3531649f5893f060861c44)
 
