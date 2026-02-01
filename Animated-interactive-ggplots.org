@@ -148,3 +148,4 @@ Aakriti Kushwaha -- [[https://github.com/aakritixyz/animint-tests][Animint Tests
 
  - *Prateek Kalwar* -> 🔗 *Live Project:* [[https://prateek-kalwar-95.github.io/animint2-worldbank/][WorldBank Visualization]] 💻 *GitHub Repository:* [[https://github.com/prateek-kalwar-95/animint2-worldbank][WorldBank GitHub]]
 
+ - Aryan Singh, [[https://github.com/Aryan-SINGH-GIT/animated-interactive-ggplots/blob/master/README.md][Tests-Solution]]
