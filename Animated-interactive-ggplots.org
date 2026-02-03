@@ -142,7 +142,7 @@ be selected.
 Contributors, please post a link to your test results here.
 - Your name, your solution here
 Aviral Sapra -- [[https://AviraL0013.github.io/worldbank-viz][worldbank-Visualisation]] -- [[https://github.com/AviraL0013/worldbank-viz/tree/gh-pages][worldbank-Github]]
-Aviral Sapra -- [[https://AviraL0013.github.io/student-performance-viz][Visualisation]] -- [[https://github.com/AviraL0013/student-performance-viz/tree/gh-pages][Viz-Github]] -- [[https://github.com/AviraL0013/student-performance-code][R file]]
+Aviral Sapra -- [[https://AviraL0013.github.io/student-performance-viz][Student Performance Visualisation]] -- [[https://github.com/AviraL0013/student-performance-viz/tree/gh-pages][Viz-Github]] -- [[https://github.com/AviraL0013/student-performance-code][R file]]
 
  - Aakriti Kushwaha -- [[https://github.com/aakritixyz/animint-tests][Animint Tests – GitHub]]
 
