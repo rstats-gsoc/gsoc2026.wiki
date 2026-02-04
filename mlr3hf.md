@@ -34,7 +34,7 @@ this page, then contact the following mentors:
 Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
 
-*  ### [Kushal Chhajed] - mlr3 + Hugging Face GSoC 2026 Tasks
+*  ### Kushal Chhajed - mlr3 + Hugging Face GSoC 2026 Tasks
 
 * **Easy Task:** [Live Report](https://kushjchhajed15-creator.github.io/mlr3-easy-task/) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-easy-task)
 * **Hard Task:** [Live Report](https://kushjchhajed15-creator.github.io/mlr3-huggingface--task/gsoc_hard_task_final.html) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-huggingface--task)
