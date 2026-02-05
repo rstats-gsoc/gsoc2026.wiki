@@ -164,9 +164,9 @@ Contributors, please post a link to your test results here.
 
 
 ** Kunal Vashisht
-GitHub: [[@kunal649][https://github.com/kunal649]] 
+GitHub: [@kunal649](https://github.com/kunal649)
 
-EASY TASK Result:[[Custom Graph Implementation (Gist)][https://gist.github.com/kunal649/9a4292c67d4541fb51d4ac3a182d3897]]
+EASY TASK Result: [Custom Graph Implementation (Gist)](https://gist.github.com/kunal649/9a4292c67d4541fb51d4ac3a182d3897)
 
 
 * Aakriti Kushwaha (Easy Test)
