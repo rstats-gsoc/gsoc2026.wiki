@@ -38,6 +38,7 @@ Potential contributor test results (to edit)
 
 * **Easy Task:** [Live Report](https://kushjchhajed15-creator.github.io/mlr3-easy-task/) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-easy-task)
 * **Hard Task:** [Live Report](https://kushjchhajed15-creator.github.io/mlr3-huggingface--task/gsoc_hard_task_final.html) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-huggingface--task)
-* aksh08022006:[Gist-easy task](https://gist.github.com/aksh08022006/2b97bd3d3a6e0ff08e496217d340004e)
-[Gist-hard task](https://gist.github.com/aksh08022006/6242537b1a3531649f5893f060861c44)
+- **Aksh Kaushik** — mlr3 + Hugging Face GSoC 2026
+  - ✅ Easy Task: [Live Report](https://aksh08022006.github.io/mlr3hf_submission_template/) | [GitHub](https://github.com/aksh08022006/mlr3hf_submission_template)
+  - ✅ Hard Task: [Live Report](https://aksh08022006.github.io/mlr3hf_submission_template/hard.html) | [GitHub](https://github.com/aksh08022006/mlr3hf_submission_template)
 
