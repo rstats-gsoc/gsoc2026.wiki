@@ -146,6 +146,5 @@ Contributors, please post a link to your test results here.
 
  - Aakriti Kushwaha -- [[https://github.com/aakritixyz/animint-tests][Animint Tests – GitHub]]
 
- - *Prateek Kalwar* -> 🔗 *Live Project:* [[https://prateek-kalwar-95.github.io/animint2-worldbank/][WorldBank Visualization]] 💻 *GitHub Repository:* [[https://github.com/prateek-kalwar-95/animint2-worldbank][WorldBank GitHub]]
-
+ - *Prateek Kalwar* - [[https://github.com/prateek-kalwar-95/r/blob/main/README.md][Solutions]] 
  - Aryan Singh, [[https://github.com/Aryan-SINGH-GIT/animated-interactive-ggplots/blob/master/README.md][Tests-Solution]]
