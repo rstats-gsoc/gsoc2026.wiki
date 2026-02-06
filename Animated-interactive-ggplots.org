@@ -140,6 +140,7 @@ be selected.
 ** Solutions of tests
 
 IMPORTANT: please avoid using AI code generation tools (Copilot, ChatGPT, etc) for this project.
+[[https://github.com/animint/animint2?tab=contributing-ov-file#avoiddeclare-ai-code-generation][Please read contributor guidelines for this project]].
 If your test results seem to be AI-generated, then you will probably not be selected as a contributor for this project.
 
 Contributors, please post a link to your test results here.
