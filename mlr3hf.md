@@ -19,11 +19,12 @@ It would be nice to be able to download data from Hugging face and get a Task.
 - docs in Rd + vignettes
 - tests
 
-## Mentors/tests
+## Tests
 
-Test 
 - easy: demonstrate how to use otsk() for two classification data sets.
-- hard: download a HF data set and convert it to a Task.
+- hard: download a HF data set and convert it to a Task. (using only R code, not python nor reticulate)
+
+## Mentors
 
 When you have finished at least one test, please add a link to it on
 this page, then contact the following mentors:
@@ -31,14 +32,12 @@ this page, then contact the following mentors:
 - [Toby Dylan Hocking](https://github.com/tdhock) toby.hocking@r-project.org
 - [Sebastian Fischer](https://github.com/sebffischer) sebastian.fischer@stat.uni-muenchen.de 
 
-Potential contributor test results (to edit)
-- Contributor Name, link to issue, link to PR
+## Potential contributor test results (to edit)
 
-*  ### Kushal Chhajed - mlr3 + Hugging Face GSoC 2026 Tasks
+IMPORTANT: please avoid using AI code generation tools (Copilot, ChatGPT, etc) for this project.
+If your test results seem to be AI-generated, then you will probably not be selected as a contributor for this project.
 
-* **Easy Task:** [Live Report](https://kushjchhajed15-creator.github.io/mlr3-easy-task/) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-easy-task)
-* **Hard Task:** [Live Report](https://kushjchhajed15-creator.github.io/mlr3-huggingface--task/gsoc_hard_task_final.html) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-huggingface--task)
-- **Aksh Kaushik** — mlr3 + Hugging Face GSoC 2026
-  - ✅ Easy Task: [Live Report](https://aksh08022006.github.io/mlr3hf_submission_template/) | [GitHub](https://github.com/aksh08022006/mlr3hf_submission_template)
-  - ✅ Hard Task: [Live Report](https://aksh08022006.github.io/mlr3hf_submission_template/hard.html) | [GitHub](https://github.com/aksh08022006/mlr3hf_submission_template)
+- Contributor Name, links
+- Kushal Chhajed - mlr3 + Hugging Face GSoC 2026 Tasks, [Live Report](https://kushjchhajed15-creator.github.io/mlr3-easy-task/) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-easy-task), **Hard Task:** [Live Report](https://kushjchhajed15-creator.github.io/mlr3-huggingface--task/gsoc_hard_task_final.html) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-huggingface--task)
+- Aksh Kaushik — mlr3 + Hugging Face GSoC 2026, Easy Task: [Live Report](https://aksh08022006.github.io/mlr3hf_submission_template/) | [GitHub](https://github.com/aksh08022006/mlr3hf_submission_template) ✅ Hard Task: [Live Report](https://aksh08022006.github.io/mlr3hf_submission_template/hard.html) | [GitHub](https://github.com/aksh08022006/mlr3hf_submission_template)
 
