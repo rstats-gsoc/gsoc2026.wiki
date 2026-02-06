@@ -43,6 +43,7 @@ this page, then contact the following mentors:
 ** Potential contributor test results (to edit)
 
 IMPORTANT: please avoid using AI code generation tools (Copilot, ChatGPT, etc) for this project.
+[[https://github.com/Rdatatable/data.table?tab=contributing-ov-file#pull-requests-prs][Please read contributor guidelines]].
 If your test results seem to be AI-generated, then you will probably not be selected as a contributor for this project.
 
 - Contributor Name, link to issue, link to PR
