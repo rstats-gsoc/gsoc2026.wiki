@@ -162,9 +162,10 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 
+
 ** Kunal Vashisht
 Github : [[https://github.com/kunal649][Link to Github]]
-Easy task : [[https://gist.github.com/kunal649/734966ad194f616f48bfda1f21d6ed85][Link to Gist]]
+Easy task : [[https://gist.github.com/kunal649/5efb0d44a0074dba3cdaf432fb0f85dc][Link to Gist]]
 Medium task : In progress...
 
 * Aakriti Kushwaha (Easy Test)
