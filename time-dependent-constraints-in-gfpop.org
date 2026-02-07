@@ -1,4 +1,4 @@
-** Background
+*** ** Background
 
 There are many R packages for changepoint detection, which is an
 important problem in many application domains (genomics, finance,
@@ -163,11 +163,12 @@ Contributors, please post a link to your test results here.
   RESULTS.
 
 
-** Kunal Vashisht
+*** Kunal Vashisht
 Github : [[https://github.com/kunal649][Link to Github]]
 Easy task : [[https://gist.github.com/kunal649/5efb0d44a0074dba3cdaf432fb0f85dc][Link to Gist]] 
-Medium task : [[https://github.com/tdhock/PeakSegOptimal/pull/23][Link to results/pull request]]
+Medium task : [[https://github.com/tdhock/PeakSegOptimal/pull/23][Link to results/pull request]] 
 Hard task : in progress...
+
 
 * Aakriti Kushwaha (Easy Test)
 GitHub: https://github.com/aakritixyz
