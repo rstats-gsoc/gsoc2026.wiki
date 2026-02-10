@@ -125,9 +125,9 @@ be selected.
     number.
   - Make a list of ggplots. For the
     grad.desc() example the plot list should be something like
-    `animint(contour=ggplot(), objective=ggplot(), time=list(variable="iteration", ms=2000))`.
-  - use `animint(source="link to repo with only source code, not tsv/json/etc files")` https://animint-manual-en.netlify.app/ch06/#source-option
-  - use `animint2pages(viz, "not_the_same_repo_as_source_code")` https://animint-manual-en.netlify.app/ch05/#pages
+    ~animint(contour=ggplot(), objective=ggplot(), time=list(variable="iteration", ms=2000))~.
+  - use ~animint(source="link to repo with only source code, not tsv/json/etc files")~ https://animint-manual-en.netlify.app/ch06/#source-option
+  - use ~animint2pages(viz, "not_the_same_repo_as_source_code")~ https://animint-manual-en.netlify.app/ch05/#pages
 - Medium-hard: first [[https://animint-manual-en.netlify.app/ch05/#gallery][read about how to create a new gallery]], then
   create one that organizes all of the data viz from the
   [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][Ports
