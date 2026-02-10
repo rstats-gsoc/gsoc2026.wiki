@@ -101,12 +101,14 @@ Do one or several --- doing more hard tests makes you more likely to
 be selected.
 - Easy: do one of the exercises listed in one of the chapters of the
   animint2 Manual, and upload your visualization to the web using
-  [[https://animint-manual-en.netlify.app/ch05/#pages][animint2pages]]
+  [[https://animint-manual-en.netlify.app/ch05/#pages][animint2pages()]]
   Include a link to your rendered data viz along with
   your R source code. Even better: use animint2 to visualize some data
   from your domain of expertise. Show an example of an error that you
   see when animint2 is loaded/attached at the same time as standard
   ggplot2.
+  - use [[https://animint-manual-en.netlify.app/ch06/#source-option][animint(source="link to repo with only source code, not tsv/json/etc files")]]
+  - use [[https://animint-manual-en.netlify.app/ch05/#pages][animint2pages(viz, "not_the_same_repo_as_source_code")]] 
 - Medium: translate an [[https://yihui.org/animation/examples/][example of the animation package]] into an
   Animint. Do not do [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][one of the examples that has already been
   ported]]. Post a link to your result on the [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][Ports of animation
@@ -126,8 +128,6 @@ be selected.
   - Make a list of ggplots. For the
     grad.desc() example the plot list should be something like
     ~animint(contour=ggplot(), objective=ggplot(), time=list(variable="iteration", ms=2000))~.
-  - use [[https://animint-manual-en.netlify.app/ch06/#source-option][animint(source="link to repo with only source code, not tsv/json/etc files")]]
-  - use [[https://animint-manual-en.netlify.app/ch05/#pages][animint2pages(viz, "not_the_same_repo_as_source_code")]] 
 - Medium-hard: first [[https://animint-manual-en.netlify.app/ch05/#gallery][read about how to create a new gallery]], then
   create one that organizes all of the data viz from the
   [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][Ports
