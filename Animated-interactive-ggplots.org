@@ -101,7 +101,7 @@ Do one or several --- doing more hard tests makes you more likely to
 be selected.
 - Easy: do one of the exercises listed in one of the chapters of the
   animint2 Manual, and upload your visualization to the web using
-  [[https://animint-manual-en.netlify.app/ch05/#pages][animint2pages()]]
+  [[https://animint-manual-en.netlify.app/ch05/#the-animint2-github-deployment-steps][The GitHub deployment steps]].
   Include a link to your rendered data viz along with
   your R source code. Even better: use animint2 to visualize some data
   from your domain of expertise. Show an example of an error that you
