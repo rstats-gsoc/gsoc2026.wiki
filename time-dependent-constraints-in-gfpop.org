@@ -1,4 +1,4 @@
-*** ** Background
+** Background
 
 There are many R packages for changepoint detection, which is an
 important problem in many application domains (genomics, finance,
