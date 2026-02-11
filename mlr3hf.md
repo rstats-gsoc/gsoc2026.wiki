@@ -38,6 +38,6 @@ IMPORTANT: please avoid using AI code generation tools (Copilot, ChatGPT, etc) f
 If your test results seem to be AI-generated, then you will probably not be selected as a contributor for this project.
 
 - Contributor Name, links
-- Kushal Chhajed - mlr3 + Hugging Face GSoC 2026 Tasks, [Live Report](https://kushjchhajed15-creator.github.io/mlr3-easy-task/) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-easy-task)
+- Kushal Chhajed - mlr3 Test Result , [Live Report](https://kushjchhajed15-creator.github.io/mlr3-easy-task/) | [GitHub Repository](https://github.com/kushjchhajed15-creator/mlr3-easy-task) Hard Task:[Live Report](https://kushjchhajed15-creator.github.io/MLR3_UPDATED_ht/HF_HardT.html ) | [GitHub Repository](https://github.com/kushjchhajed15-creator/MLR3_UPDATED_ht)
 - Aksh Kaushik — mlr3 + Hugging Face GSoC 2026, Easy Task: [Live Report](https://aksh08022006.github.io/mlr3hf_submission_template/) | [GitHub](https://github.com/aksh08022006/mlr3hf_submission_template) ✅ Hard Task: [Live Report](https://aksh08022006.github.io/mlr3hf_submission_template/hard.html) | [GitHub](https://github.com/aksh08022006/mlr3hf_submission_template)
 
