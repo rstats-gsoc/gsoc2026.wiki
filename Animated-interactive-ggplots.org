@@ -138,9 +138,9 @@ be selected.
   send us a Pull Request. Upload a screencast to Vimeo that shows
   you executing your test from the R command line.
   Make sure to
-  - `install.packages("chromote")`
-  - use `tests_init()` to start the remote-controlled web browser.
-  - use `animint2HTML()` to get the HTML rendered by the animint.js code.
+  - =install.packages("chromote")=
+  - use =tests_init()= to start the remote-controlled web browser.
+  - use =animint2HTML()= to get the HTML rendered by the animint.js code.
     - parse the result to verify that the data are rendered to SVG. (look at other test-renderer-* files for examples)
   - show two windows,
     - a remote-controlled browser window rendering the data viz, 
