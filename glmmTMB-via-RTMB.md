@@ -76,5 +76,6 @@ Contributors, please post a link to your test results here.
 1) Name: Siddhesh Akole , [GITHUB PROFILE: "Siddd-hrr"](https://github.com/Siddd-hrr)
 -  [Easy-test](https://github.com/Siddd-hrr/rstats-gsoc2026-task--glmmTMB-via-RTMB-/blob/main/README.md)
 -  [Medium-test](https://github.com/Siddd-hrr/rstats-gsoc2026-task--glmmTMB-via-RTMB-/blob/main/README.md)
+-  [Hard-test](https://github.com/Siddd-hrr/rstats-gsoc2026-task--glmmTMB-via-RTMB-/blob/main/README.md)
 
 
