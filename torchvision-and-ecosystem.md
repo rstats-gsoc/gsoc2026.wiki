@@ -49,13 +49,13 @@ of the tests below.
 Contributors, please do one or more of the following tests before
 contacting the mentors above. Doing more hard tests makes you more likely to be selected.
 
-**Easy**: _Documentation_ Propose an article that mimic [fcn_resnet example article](https://torchvision.mlverse.org/dev/articles/examples/fcnresnet) but using one of the [faster_rcnn object detection model](https://torchvision.mlverse.org/dev/reference/model_fasterrcnn) and incorporate [latest evolution of the model output](https://github.com/mlverse/torchvision/commit/154d3520e84d86e046290e673d1a39fc8c71e5db)
+**Easy**: _Documentation_ Propose an article that mimic [fcn_resnet example article](https://torchvision.mlverse.org/dev/articles/examples/fcnresnet) but using one of the [faster_rcnn object detection model](https://torchvision.mlverse.org/dev/reference/model_fasterrcnn) and incorporate [latest evolution of the faster_rcnn model output](https://github.com/mlverse/torchvision/commit/154d3520e84d86e046290e673d1a39fc8c71e5db)
 
-**Medium**: _Collaboration_ Find a typo or inconsistency or improvement in the roxygen2 help text / Vignettes / Articles of the [{torchvision}](https://torchvision.mlverse.org/dev/) package and propose a fix via a github pull request.
+**Medium**: _Collaboration_ Find a typo or inconsistency or improvement in the roxygen2 help text / Vignettes / Articles of the [{torchvision}](https://torchvision.mlverse.org/dev/) package. Add an entry for this in the NEWS.md file. Build the documentation and propose a fix with the 3 files (R file ,Rd file, NEWS.md) via a [github pull request](https://github.com/mlverse/torchvision/compare). 
 
 **Hard**: _Visualization_ Complete the [`draw_keypoints()`](https://github.com/mlverse/torchvision/blob/ba200df59094e25f4da52b096c06228996dd4da6/R/vision_utils.R#L476-L492) function to draw thin lines between keypoints. Demonstrate result through a sensible example.
 
-**Hard**: _Rcpp interface_ TBD
+**Hard**: _Rcpp interface_ Please demonstrate a R function code that expose in R a C++ function of your choice with its parameters.
 
 
 
