@@ -47,9 +47,17 @@ of the tests below.
 ## Tests
 
 Contributors, please do one or more of the following tests before
-contacting the mentors above.
+contacting the mentors above. Doing more hard tests makes you more likely to be selected.
 
-TBD
+**Easy**: _Documentation_ Fix the errors in the [fcn_resnet example article](https://torchvision.mlverse.org/dev/articles/examples/fcnresnet) according to [recent evolution of the model](https://github.com/mlverse/torchvision/commit/154d3520e84d86e046290e673d1a39fc8c71e5db)
+
+**Medium**: _Collaboration_ Find a typo or inconsistency or improvement in the roxygen2 help text / Vignettes / Articles of the [{torchvision}](https://torchvision.mlverse.org/dev/) package and propose a fix via a github pull request.
+
+**Hard**: _Visualization_ Complete the [`draw_keypoints()`](https://github.com/mlverse/torchvision/blob/ba200df59094e25f4da52b096c06228996dd4da6/R/vision_utils.R#L476-L492) function to draw thin lines between keypoints. Demonstrate result through a sensible example.
+
+**Hard**: _Rcpp interface_ TBD
+
+
 
 ## Solutions of tests
 
