@@ -49,7 +49,7 @@ of the tests below.
 Contributors, please do one or more of the following tests before
 contacting the mentors above. Doing more hard tests makes you more likely to be selected.
 
-**Easy**: _Documentation_ Fix the errors in the [fcn_resnet example article](https://torchvision.mlverse.org/dev/articles/examples/fcnresnet) according to [recent evolution of the model](https://github.com/mlverse/torchvision/commit/154d3520e84d86e046290e673d1a39fc8c71e5db)
+**Easy**: _Documentation_ Propose an article that mimic [fcn_resnet example article](https://torchvision.mlverse.org/dev/articles/examples/fcnresnet) but using one of the [faster_rcnn object detection model](https://torchvision.mlverse.org/dev/reference/model_fasterrcnn) and incorporate [latest evolution of the model output](https://github.com/mlverse/torchvision/commit/154d3520e84d86e046290e673d1a39fc8c71e5db)
 
 **Medium**: _Collaboration_ Find a typo or inconsistency or improvement in the roxygen2 help text / Vignettes / Articles of the [{torchvision}](https://torchvision.mlverse.org/dev/) package and propose a fix via a github pull request.
 
