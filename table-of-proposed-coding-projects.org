@@ -14,6 +14,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[torchvision and ecosystem]]           |        350 | Potential contributor | C Regouby             | C++              |
 | [[mlr3hf][mlr3 hugging face]]       |        350 | Need contributor      | TD Hocking, S Fischer |                  |
 | [[Multivariate Support and Performance Improvements in imputeTestbench]]                    |        350 | Potential contributor | A Gupta, N Bokde |              |
+| [[Jaya for Modern Hyperparameter Optimization]]                    |        350 | Potential contributor | N Bokde, V Tiwari |              |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
