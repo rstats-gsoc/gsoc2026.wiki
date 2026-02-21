@@ -62,8 +62,8 @@ contacting the mentors above. Doing more hard tests makes you more likely to be 
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
-- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
-  RESULTS.
+- Chandraveer Singh, https://github.com/Chandraveersingh1717, https://github.com/mlverse/torchvision/pull/292
+  
 
 Srishti Dutta , https://github.com/srishtiii28 , https://github.com/srishtiii28/torchtest , https://srishtiii28.github.io/torchtest/
 There isn't a GitHub Pages site here.
