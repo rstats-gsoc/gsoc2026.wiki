@@ -63,7 +63,7 @@ contacting the mentors above. Doing more hard tests makes you more likely to be 
 
 Contributors, please post a link to your test results here.
 - Chandraveer Singh, https://github.com/Chandraveersingh1717, https://github.com/mlverse/torchvision/pull/292, 
- https://github.com/mlverse/torchvision/pull/293 ,  https://github.com/mlverse/torchvision/pull/294
+ https://github.com/mlverse/torchvision/pull/293 ,  https://github.com/mlverse/torchvision/pull/294 , https://github.com/mlverse/torchvision/pull/295
   
 
 Srishti Dutta , https://github.com/srishtiii28 , https://github.com/srishtiii28/torchtest , https://srishtiii28.github.io/torchtest/
