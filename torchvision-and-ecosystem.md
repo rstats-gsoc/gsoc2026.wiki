@@ -37,11 +37,10 @@ The impact of those improvements to the mlverse packages will be a increasing ad
 Contributors, please contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is an advanced 
-  user of R packages {torchvision}.
-- Christophe Regouby <christophe.regouby@free.fr> is an expert in deep-learning,
+- EVALUATING MENTOR: Christophe Regouby <christophe.regouby@free.fr> is an expert in deep-learning,
   contributor or {torchvision} and maintainer of {tabnet} and has previous GSOC 
   experience with r-project organization in 2025.
+- Toby Hocking <toby.hocking@r-project.org> is an advanced user of R packages torch and {torchvision}.
 
 
 ## Tests
