@@ -6,20 +6,29 @@ In real-world classification problems, there is often class imbalance
 * small minority of pixels with object to detect, large majority of background, in image segmentation.
 * small minority of rare words, large majority of frequent words, in large language models.
 
+
 ## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+torch in R has weighted loss functions which can be useful when the test set and train set have different levels of class imbalance.
+ROC curves are often used for evaluation of imbalanced binary classification.
+A ROC curve can be optimized in gradient descent using [AUM loss](https://jmlr.org/papers/v24/21-0751.html),
+which is included in torch since 2025, `torch::nn_aum_loss()`.
 
 ## Details of your coding project
 
-What exactly do you want your contributor to code in the 10 week coding period?
-What functions? What do they do? Docs? Tests? Vignettes?
+[mlr3torchAUM](https://github.com/tdhock/mlr3torchAUM) is an R package on GitHub, with the AUM loss and some custom samplers for gradient descent in imbalanced data.
+Goal is to add new functions, and submit to CRAN.
+
+Implement several standard (and state-of-the-art) baselines for imbalanced classification, in the mlr3torch framework, so we can easily compare different learning algorithms on different data sets.
+
+- all pairs losses like https://arxiv.org/abs/2302.11062 and https://libauc.org/
+- over- and under- sampling including SMOTE
+- re-weighting logistic loss
+
+Tests and documentation, vignettes, CRAN submission.
 
 ## Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
 
 ## Mentors
 
