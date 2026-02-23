@@ -23,7 +23,7 @@ Implement several standard (and state-of-the-art) baselines for imbalanced class
 
 - all pairs losses like https://arxiv.org/abs/2302.11062 and https://libauc.org/
 - over- and under- sampling including SMOTE
-- re-weighting logistic loss
+- re-weighting logistic loss https://mlr3book.mlr-org.com/chapters/chapter13/beyond_regression_and_classification.html#cost-sensitive-measure
 
 Tests and documentation, vignettes, CRAN submission.
 
