@@ -29,37 +29,16 @@ Tests and documentation, vignettes, CRAN submission.
 
 ## Expected impact
 
+This project will make it easier to compare different approaches for imbalanced classification in R.
 
 ## Mentors
-
-MENTORS: fill in this part. each project needs 2 mentors. One should
-be an expert R programmer with previous package development
-experience, and the other can be a domain expert in some other field
-or application area (optimization, bioinformatics, machine learning,
-data viz, etc). Ideally one of the two mentors should have previous
-experience with GSOC (either as a contributor or mentor). Please provide
-contact info for each mentor, along with qualifications.
-
-IMPORTANT: you MUST write "EVALUATING" for one mentor, who will be
-required to do the three evaluations of the contributor during the
-summer. In previous years we have had issues with mentors who do not
-fill in evaluations, and when this happens R project is penalized
-(money is taken away), although contributors are not penalized (contributors
-are passed by default if no mentor eval is submitted). Therefore one
-mentor must take responsibility for doing the evaluations, and you
-must indicate that here, and your contributor must indicate that as well
-in the application. If it is not clear which mentor will be the
-EVALUATING mentor then your project will not be accepted. Example:
 
 Contributors, please contact mentors below after completing at least one
 of the tests below.
 
 - EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the
-  author of R packages X and Y.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning,
-  and has previous GSOC experience with
-  NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
-
+  author of R packages mlr3torchAUM and aum.
+- Other Dev TODO.
 
 ## Tests
 
@@ -74,15 +53,11 @@ you ask, the easier it will be for you to choose between the contributors
 that apply for your project!  Please modify the suggestions below to
 make them specific for your project.
 
-- Easy: something that any useR should be able to do, e.g. download
-  some existing package listed in the Related Work, and run it on some
-  example data.
-- Medium: something a bit more complicated. You can encourage contributors
-  to write a script or some functions that show their R coding
-  abilities.
-- Hard: Can the contributor write a package with Rd files, tests, and
-  vignettes? If your package interfaces with non-R code, can the
-  contributor write in that other language?
+- Easy: install the package,
+  - run the [typical usage](https://github.com/tdhock/mlr3torchAUM/blob/main/vignettes/Typical_usage.Rmd) vignette, and post a link to the rendered Rmd.
+  - re-run the code in [this blog](https://tdhock.github.io/blog/2025/mlr3torch-batch-samplers), and post a link to your results. Are they consistent?
+- Medium: propose a PR to solve the [issue of duplicated logic between two similar classes](https://github.com/tdhock/mlr3torchAUM/issues/4).
+- Hard: propose a PR with new torch R code implementing the squared hinge loss in https://arxiv.org/pdf/2302.11062 efficiently using the cumsum, and write some tests that verify your code is correct.
 
 ## Solutions of tests
 
