@@ -11,7 +11,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Time-dependent constraints in gfpop]] |        350 | Need contributor      | V Runge, G Romano     | C++              |
 | [[data.table]]                          | 175 or 350 | Need contributor      | TD Hocking, A Chetia  | C                |
 | [[glmmTMB via RTMB]]                    |        350 | Potential contributor | M Brooks, B Bolker, K Kristensen | C++              |
-| [[torchvision and ecosystem]]           |        350 | Potential contributor | C Regouby             | C++              |
+| [[torchvision and ecosystem]]           |        350 | Potential contributor | C Regouby, TD Hocking             | C++              |
 | [[mlr3hf][mlr3 hugging face]]       |        350 | Need contributor      | TD Hocking, S Fischer |                  |
 | [[Multivariate Support and Performance Improvements in imputeTestbench]]                    |        350 | Potential contributor | A Gupta, N Bokde |              |
 | [[Jaya for Modern Hyperparameter Optimization]]                    |        350 | Potential contributor | N Bokde, V Tiwari |              |
