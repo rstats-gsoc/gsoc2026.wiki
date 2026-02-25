@@ -15,7 +15,7 @@ The bridge between R and Rust is [extendr](https://extendr.github.io/extendr/ext
 - [faer](https://github.com/sarah-ek/faer-rs): Modern Rust linear algebra library with a sparse module and iterative solvers (CG, BiCGSTAB) — the primary math backend for this project. Use version 0.19+ to ensure sparse iterative solver support.
 - [petgraph](https://github.com/petgraph/petgraph): Rust graph construction and adjacency logic
 - [Rcpp](https://www.rcpp.org/): Existing C++ bridge (this project is a memory-safe alternative, not a replacement)
-- [Graph Signal Processing](https://en.wikipedia.org/wiki/Graph_signal_processing): the mathematical framework underlying this project — signals on graphs, graph Fourier transform, spectral filtering
+- [Graph Signal Processing](https://web.media.mit.edu/~xdong/talk/BDI_GSP.pdf): the mathematical framework underlying this project — signals on graphs, graph Fourier transform, spectral filtering
 - [Normalized Graph Laplacian](https://en.wikipedia.org/wiki/Laplacian_matrix#Symmetric_normalized_Laplacian): the core operator; eigendecomposition gives the graph Fourier basis
 - [Compressed Sparse Column (CSC)](<https://en.wikipedia.org/wiki/Sparse_matrix#Compressed_sparse_column_(CSC_or_CCS)>): the sparse matrix format used by R's `dgCMatrix` and `faer`
 - [Conjugate Gradient method](https://en.wikipedia.org/wiki/Conjugate_gradient_method): iterative solver for (I + αL)x = b when L is symmetric positive semi-definite
