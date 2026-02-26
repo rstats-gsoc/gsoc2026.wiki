@@ -64,3 +64,5 @@ make them specific for your project.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+- **Aman Kashyap**, [GitHub Profile](https://github.com/AmanKashyap0807), **Medium Test Completed**: [PR - # Fix #4: Refactor batch samplers to remove duplication](https://github.com/tdhock/mlr3torchAUM/pull/8)
+
