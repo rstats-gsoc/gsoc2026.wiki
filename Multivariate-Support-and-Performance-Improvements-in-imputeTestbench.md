@@ -106,3 +106,6 @@ Contributors, please post a link to your test results below:
 | Contributor Name | GitHub Profile | Test Results |
 | ---------------- | -------------- | ------------ |
 
+-Kushal Chhajed- Easy test Result:-
+[Live Report](https://kushjchhajed15-creator.github.io/multivariate_gsoc26/multivariate_EasyT.html) | [GitHub Repository](https://github.com/kushjchhajed15-creator/multivariate_gsoc26)
+
