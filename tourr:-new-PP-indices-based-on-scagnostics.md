@@ -1,52 +1,31 @@
 ## Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+This project will enhance the [tourr](https://github.com/ggobi/tourr) package to equip it with new methods for projection pursuit (PP) indexes based on scagnostics functions.
 
 ## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+The [spinebil](https://github.com/uschiLaa/spinebil) package provides functionality to diagnose potential projection pursuit indexes. The package [ferrn](https://github.com/huizezhang-sherry/ferrn/) provides diagnostics for the projection pursuit guided tour, which is available in the [tourr](https://github.com/ggobi/tourr) package. The tourr package has some existing PP indexes, and the new functionality should follow this form. The [cassowaryr](https://numbats.github.io/cassowaryr/) package contains an implementation of scagnostics that is accessible and debuggable, and suitable for developing into PP indexes.
 
 ## Details of your coding project
 
-What exactly do you want your contributor to code in the 10 week coding period?
-What functions? What do they do? Docs? Tests? Vignettes?
+The project involves
+
+* adding functions that build on cassowaryr functionality to produce new PP indexes for the guided tour.
+* document code, and possibly add a new data set
+* provide examples of usage of the new functionality
+* develop tests for the new functions
+* prepare the package with the changes for CRAN
+* write a vignette providing guidance on using the new functions
+* compare results from these PP guided tours with results obtained by non-linear dimension reduction methods like tSNE and UMAP
 
 ## Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+The availability of this package will provide new projection pursuit guided tours. Projection pursuit is widely used to reduce the dimension of high-dimensional data sets, to capture structure and associations that cannot be seen from principal component analysis. It is a linear dimension reduction method, so it doesn't suffer from hallucinations occurring from non-linear dimension reduction methods like t-SNE and UMAP.
 
 ## Mentors
 
-MENTORS: fill in this part. each project needs 2 mentors. One should
-be an expert R programmer with previous package development
-experience, and the other can be a domain expert in some other field
-or application area (optimization, bioinformatics, machine learning,
-data viz, etc). Ideally one of the two mentors should have previous
-experience with GSOC (either as a contributor or mentor). Please provide
-contact info for each mentor, along with qualifications.
-
-IMPORTANT: you MUST write "EVALUATING" for one mentor, who will be
-required to do the three evaluations of the contributor during the
-summer. In previous years we have had issues with mentors who do not
-fill in evaluations, and when this happens R project is penalized
-(money is taken away), although contributors are not penalized (contributors
-are passed by default if no mentor eval is submitted). Therefore one
-mentor must take responsibility for doing the evaluations, and you
-must indicate that here, and your contributor must indicate that as well
-in the application. If it is not clear which mentor will be the
-EVALUATING mentor then your project will not be accepted. Example:
-
-Contributors, please contact mentors below after completing at least one
-of the tests below.
-
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the
-  author of R packages X and Y.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning,
-  and has previous GSOC experience with
-  NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
+* EVALUATING MENTOR: Di Cook [dicook@monash.edu](mailto:dicook@monash.edu) is the author of numerous R packages including tourr, nullabor, GGally, and has had extensive GSOC experience since 2012.
+* Co-mentor: Jess Leung [jessica.leung@monash.edu](mailto:jessica.leung@monash.edu) is an expert in optimisation.
 
 
 ## Tests
