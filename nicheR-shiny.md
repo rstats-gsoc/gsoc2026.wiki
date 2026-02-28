@@ -6,6 +6,8 @@ Virtual niche simulations help researchers test ideas by creating controlled dat
 
 `nicheR` addresses this gap by offering an integrated, R-native framework for ellipsoid-based virtual niches. It streamlines virtual niche construction, visualizations, predictions, and data generation into a single, reproducible workflow, enabling researchers to develop, test, and compare ecological hypotheses more efficiently through code. The dynamic nature of virtual niche development that allows users to find appropriate parameters for hypothesis testing underscores the need for an expansion of `nicheR` to include interactive explorations in its process. 
 
+<br>
+
 ## Related work
 
 Three primary tools have shaped the development of virtual species and virtual niche simulations in ENM and SDMs:
@@ -17,6 +19,8 @@ Three primary tools have shaped the development of virtual species and virtual n
   - Finally, [`evniche`](https://github.com/marlonecobos/evniche/) is a lesser-known but theoretically rigorous non-CRAN R package designed to create, modify, and explore virtual niches, with a stronger emphasis on environmental space representations and ellipsoid-based niche concepts.
 
 `nicheR` is an R package that builds directly on these existing approaches by unifying ellipsoidal virtual niche construction, visualizations, predictions, and data generation in a well-documented R package. Whit the support of GSoC `nicheR` can be expanded with an integrated R Shiny graphical user interface (GUI). The GUI will offer an accessible entry point for users who prefer interactive exploration, while still producing transparent, exportable objects and scripts that integrate seamlessly with fully scripted, reproducible analyses.
+
+<br>
 
 ## Details of your coding project
 
@@ -72,9 +76,13 @@ The goal of this GSOC project is to build the R Shiny GUI for the `nicheR` packa
   - A “Getting started” vignette demonstrating how to use the GUI for the package.
   - An additional vignette for advanced use of the GUI. 
 
+<br>
+
 ## Expected impact
 
 This project will deliver an R-native, interactive tool for ellipsoid-based virtual niche development, combining intuitive visualization with reproducible workflows. By lowering technical barriers while preserving methodological rigor, `nicheR` will expand access to advanced methods for researchers, instructors, and students across the R community.
+
+<br>
 
 ## Mentors
 
@@ -85,6 +93,7 @@ of the tests below.
 
 [**Vijay Barve**](https://github.com/vijaybarve), vijay.barve@gmail.com, is a biodiversity data scientist who has been a GSoC student and mentor since 2012 with the R Project Organization. Vijay is the author and maintainer of `bdvis` and has contributed to several packages on CRAN.
 
+<br>
 
 ## Tests
 
@@ -120,6 +129,8 @@ Please complete one or more of the following tests before contacting the mentors
   - A DESCRIPTION file and license
   - A README with installation and usage instructions
   - Configure GitHub Actions to run R CMD check with no errors, warnings, or notes.
+
+<br>
 
 ## Solutions of tests
 
