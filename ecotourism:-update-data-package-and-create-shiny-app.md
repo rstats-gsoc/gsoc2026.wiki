@@ -13,7 +13,6 @@ The project involves
 * update data to include most of 2025
 * develop teaching materials for instructors of elementary data science and statistics units
 * design, implement and deploy a shiny app that can help users learn abour best locations and times to spot wildlife across Australia.
-* 
 
 ## Expected impact
 
