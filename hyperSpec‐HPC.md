@@ -76,3 +76,4 @@ Contributors, please do one or more of the following tests before contacting the
 Contributors, please post a link to your test results here.
 
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
+- Tamaghna Chattopadhyay : [GitHub Profile link](https://github.com/shinigami-777), [Easy test](https://github.com/shinigami-777/hyperSpec-Tasks/tree/main/easy_task), [Medium Test](https://github.com/shinigami-777/hyperSpec-Tasks/tree/main/medium_task), [Hard Test](https://github.com/shinigami-777/hyperSpec-Tasks/tree/main/hard_task).
