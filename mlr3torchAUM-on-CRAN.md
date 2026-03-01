@@ -66,5 +66,5 @@ Contributors, please post a link to your test results here.
   RESULTS. 
 - **Aman Kashyap** : [GitHub Profile](https://github.com/AmanKashyap0807), **Medium Test Completed**: [PR - # Fix #4: Refactor batch samplers to remove duplication](https://github.com/tdhock/mlr3torchAUM/pull/8)
 - **Aditya Bansal** : [github](https://github.com/adit-0132), [easy test 1](https://adit-0132.github.io/my-pages/Typical_usage.html), [medium test](https://github.com/tdhock/mlr3torchAUM/pull/11)
-- **Siddhesh Akole** : [Github](https://github.com/Siddd-hrr), [Easy-test](https://github.com/Siddd-hrr/rstats-gsoc2026-task--mlr3torchAUM-on-CRAN/blob/main/Easy-test/README.md), [Medium-test](https://github.com/tdhock/mlr3torchAUM/pull/12)
+- **Siddhesh Akole** : [Github](https://github.com/Siddd-hrr), [Easy-test](https://github.com/Siddd-hrr/rstats-gsoc2026-task--mlr3torchAUM-on-CRAN/blob/main/Easy-test/README.md), [Medium-test](https://github.com/tdhock/mlr3torchAUM/pull/12), [Hard-test](https://github.com/tdhock/mlr3torchAUM/pull/15)
 - **Aditya Karki** : [GitHub Profile](https://github.com/Aditya-karki1), [Easy-test](https://gist.github.com/Aditya-karki1/9b64de9ebcb44ea85cf06b302101350d), [Medium-test](https://github.com/tdhock/mlr3torchAUM/pull/9), [Hard-test](https://github.com/tdhock/mlr3torchAUM/pull/10)
