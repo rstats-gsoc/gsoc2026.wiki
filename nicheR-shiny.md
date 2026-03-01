@@ -137,3 +137,4 @@ Please complete one or more of the following tests before contacting the mentors
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+- Vaibhav Manihar, [Profile Link](https://github.com/vai-man), [Easy & Medium Tests](https://github.com/vai-man/nicheRshiny-test), [Hard Test](https://github.com/vai-man/nicheRshiny)
