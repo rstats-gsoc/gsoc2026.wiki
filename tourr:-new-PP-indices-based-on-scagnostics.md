@@ -36,7 +36,7 @@ Contributors, please do one or more of the following tests before contacting the
 
 * Easy: Fork the [tourr](https://github.com/ggobi/tourr) package and add a new PP index function based on the scagnostic skinny. 
 * Medium: Write a short vignette for the tourr package illustrating the use of the index with jellyfish optimisation.
-* Hard: Extract a selection of daily finance data (e.g. bitcoin prices) using the [yahoofinancer](https://yahoofinancer.rsquaredacademy.com) for 2025, and use your index to find combinations of the products that are behaving similar over the year.
+* Hard: Extract a selection of daily finance data (e.g. bitcoin prices) using the [yahoofinancer](https://yahoofinancer.rsquaredacademy.com) for 2025, and use your PP index to generate a guided tour of the products to find combinations that are behaving similarly over the year. Share the code or an animated gif of this.
 
 ## Solutions of tests
 
