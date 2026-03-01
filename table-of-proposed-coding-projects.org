@@ -16,7 +16,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[mlr3hf][mlr3 hugging face]]       |        350 | Need contributor      | TD Hocking, S Fischer |                  |
 | [[Multivariate Support and Performance Improvements in imputeTestbench]]                    |        350 | Potential contributor | A Gupta, N Bokde |              |
 | [[Jaya for Modern Hyperparameter Optimization]]                    |        350 | Potential contributor | N Bokde, V Tiwari |              |
-| [[hyperSpec-HPC: Fast Sparse Spectral Kernels in R and Rust|hyperSpec‐HPC]] | 350 | Need contributor | E Oduniyi | Rust |
+| [[hyperSpec-HPC: Fast Sparse Spectral Kernels in R and Rust|hyperSpec‐HPC]] | 350 | Potential contributor | E Oduniyi | Rust |
 | [[nicheR shiny]] | 350 | Potential contributor | ME Cobos, V Barve |  |
 | [[tourr: new PP indices based on scagnostics]] | 350 | Potential contributor | D Cook, J Leung | R |
 | [[ecotourism: update data package and create shiny app]] | 350 | Potential contributor | D Cook, L Cook | R |
