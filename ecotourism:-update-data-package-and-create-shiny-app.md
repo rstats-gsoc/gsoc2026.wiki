@@ -4,7 +4,7 @@ This project will update the data in the package, develop teaching materials and
 
 ## Related work
 
-The [ecotourism](https://vahdatjavad.github.io/ecotourism/) package was developed as part of GSoC 2025. This year the tourism data needs to be completed, because full records were not available in 2025. 
+The [ecotourism](https://vahdatjavad.github.io/ecotourism/) package was developed as part of GSoC 2025. This year the tourism data needs to be completed, because full records were not available in 2025. The [nycflights13](https://nycflights13.tidyverse.org/) and [palmerpenguins](https://allisonhorst.github.io/palmerpenguins/articles/intro.html) are good example data packages.
 
 ## Details of your coding project
 
@@ -17,21 +17,21 @@ The project involves
 
 ## Expected impact
 
-The availability of this package will provide new projection pursuit guided tours. Projection pursuit is widely used to reduce the dimension of high-dimensional data sets, to capture structure and associations that cannot be seen from principal component analysis. It is a linear dimension reduction method, so it doesn't suffer from hallucinations occurring from non-linear dimension reduction methods like t-SNE and UMAP.
+Data packages have made substantial impact on the community. They are used in classrooms for teaching, and for examples in published research.
 
 ## Mentors
 
 * EVALUATING MENTOR: Di Cook [dicook@monash.edu](mailto:dicook@monash.edu) is the author of numerous R packages, including tourr, nullabor, GGally, and has had extensive GSOC experience since 2012.
-* Co-mentor: Jess Leung [jessica.leung@monash.edu](mailto:jessica.leung@monash.edu) is an expert in optimisation.
+* Co-mentor: Lyn Cook [l.cook@uq.edu.au](mailto:l.cook@uq.edu.au) is an expert in Australian wildlife.
 
 
 ## Tests
 
 Contributors, please do one or more of the following tests before contacting the mentors above.
 
-* Easy: Fork the [tourr](https://github.com/ggobi/tourr) package and add a new PP index function based on the scagnostic skinny. 
-* Medium: Write a short vignette for the tourr package illustrating the use of the index with jellyfish optimisation. Share this using a pull request to the original repo.
-* Hard: Extract a selection of daily finance data (e.g. bitcoin prices) using the [yahoofinancer](https://yahoofinancer.rsquaredacademy.com) for 2025, and use your PP index to generate a guided tour of the products to find combinations that are behaving similarly over the year. Share the code or an animated gif of this.
+* Easy: Using the template tutorial [here](https://github.com/numbats/ddde/blob/main/week3/tutorial.qmd), write three questions related to the current version of the ecotourism package that will practice joining the occurrence data with tourism data with weather data, for one region, one organism, and one month. 
+* Medium: Construct a shiny app that displays a map of Australia, has a menu to select one of the organisms in the current package, and displays the locations of occurrences.
+* Hard: Write a function that takes occurrence and weather data and predicts the top five days and times to spot an organism.
 
 ## Solutions of tests
 
