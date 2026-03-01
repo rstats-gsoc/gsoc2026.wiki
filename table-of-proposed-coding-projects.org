@@ -18,7 +18,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Jaya for Modern Hyperparameter Optimization]]                    |        350 | Potential contributor | N Bokde, V Tiwari |              |
 | [[hyperSpec-HPC: Fast Sparse Spectral Kernels in R and Rust|hyperSpec‐HPC]] | 350 | Need contributor | E Oduniyi | Rust |
 | [[nicheR shiny]] | 350 | Potential contributor | ME Cobos, V Barve |  |
-| [tourr PP indexes](https://github.com/rstats-gsoc/gsoc2026/wiki/tourr:-new-PP-indices-based-on-scagnostics) | 350 | Potential contributor | D Cook, J Leung | R |
+| [[tourr: new PP indices based on scagnostics]] | 350 | Potential contributor | D Cook, J Leung | R |
 
 
 Project ideas have a 'Status' column which describes the current
