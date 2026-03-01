@@ -17,6 +17,8 @@ The project involves
 * prepare the package with the changes for CRAN
 * write a vignette providing guidance on using the new functions
 * compare results from these PP guided tours with results obtained by non-linear dimension reduction methods like tSNE and UMAP
+* create new PP indexes that will take a categorical variable as input, and use the scagnostic function to find the largest difference between the two groups.
+* extend the PP index functions to use a penalty term to better handle a large number of variables, like the current pda index
 
 ## Expected impact
 
@@ -24,32 +26,17 @@ The availability of this package will provide new projection pursuit guided tour
 
 ## Mentors
 
-* EVALUATING MENTOR: Di Cook [dicook@monash.edu](mailto:dicook@monash.edu) is the author of numerous R packages including tourr, nullabor, GGally, and has had extensive GSOC experience since 2012.
+* EVALUATING MENTOR: Di Cook [dicook@monash.edu](mailto:dicook@monash.edu) is the author of numerous R packages, including tourr, nullabor, GGally, and has had extensive GSOC experience since 2012.
 * Co-mentor: Jess Leung [jessica.leung@monash.edu](mailto:jessica.leung@monash.edu) is an expert in optimisation.
 
 
 ## Tests
 
-Contributors, please do one or more of the following tests before
-contacting the mentors above.
+Contributors, please do one or more of the following tests before contacting the mentors above.
 
-MENTORS: write several tests that potential contributors can do to
-demonstrate their capabilities for this particular project.  Ask some
-hard questions that will give you insight about how the contributors write
-code to solve problems. You'll see that the harder the questions that
-you ask, the easier it will be for you to choose between the contributors
-that apply for your project!  Please modify the suggestions below to
-make them specific for your project.
-
-- Easy: something that any useR should be able to do, e.g. download
-  some existing package listed in the Related Work, and run it on some
-  example data.
-- Medium: something a bit more complicated. You can encourage contributors
-  to write a script or some functions that show their R coding
-  abilities.
-- Hard: Can the contributor write a package with Rd files, tests, and
-  vignettes? If your package interfaces with non-R code, can the
-  contributor write in that other language?
+* Easy: Fork the [tourr](https://github.com/ggobi/tourr) package and add a new PP index function based on the scagnostic skinny. 
+* Medium: Write a short vignette for the tourr package illustrating the use of the index with jellyfish optimisation.
+* Hard: Extract a selection of daily finance data (e.g. bitcoin prices) using the [yahoofinancer](https://yahoofinancer.rsquaredacademy.com) for 2025, and use your index to find combinations of the products that are behaving similar over the year.
 
 ## Solutions of tests
 
