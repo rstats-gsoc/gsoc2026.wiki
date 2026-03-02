@@ -140,4 +140,4 @@ Contributors, please post a link to your test results here.
 - Vaibhav Manihar, [Profile Link](https://github.com/vai-man), [Easy & Medium Tests](https://github.com/vai-man/nicheRshiny-test), [Hard Test](https://github.com/vai-man/nicheRshiny)
 - Mariana Castaneda Guzman:
   - Github Profile: [castanedaM](https://github.com/castanedaM)
-  - Test Solutions: [easy](https://github.com/castanedaM/nicheR_GSoC_2026_test_solutions/blob/main/easy_test_solution.R), [medium](https://github.com/castanedaM/nicheR_GSoC_2026_test_solutions/blob/main/medium_test_solution.R), and hard.
+  - Test Solutions: [easy](https://github.com/castanedaM/nicheR_GSoC_2026_test_solutions/blob/main/easy_test_solution.R), [medium](https://github.com/castanedaM/nicheR_GSoC_2026_test_solutions/blob/main/medium_test_solution.R), and [hard](https://github.com/castanedaM/nicheR_GSoC_2026_test_solutions/tree/main/HardTestSolution).
