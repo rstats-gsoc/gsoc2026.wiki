@@ -110,4 +110,3 @@ Contributors, please post a link to your test results below:
 -Kushal Chhajed- Easy test Result:-
 [Live Report](https://kushjchhajed15-creator.github.io/multivariate_gsoc26/multivariate_EasyT.html) | [GitHub Repository](https://github.com/kushjchhajed15-creator/multivariate_gsoc26)
 
-| Vaastavi | [vortex-wq](https://github.com/vortex-wq) | [Easy Task](https://github.com/[vortex-wq/Multivariate-Support-and-Performance-Improvements-in-imputeTestbench](https://github.com/vortex-wq/Multivariate-Support-and-Performance-Improvements-in-imputeTestbench/tree/main/easy-task)/tree/main/easy-task) 
