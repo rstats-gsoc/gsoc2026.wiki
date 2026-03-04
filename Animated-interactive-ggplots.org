@@ -164,4 +164,4 @@ Contributors, please post a link to your test results here.
  - Aryan Singh, [[https://github.com/Aryan-SINGH-GIT/animated-interactive-ggplots/blob/master/README.md][Tests-Solution]]
  - *Gaurav Chaudhary* -- [[https://github.com/ANAMASGARD/r][Solutions]]
  - Samiksha Sharma - [(https://samiksha22911.github.io/prime_test_folder/)]
- - Ashish Tiwari – [Animint2 Tests](https://github.com/ashishtiwari03/animint2-tests)
+ - Ashish Tiwari -- [[https://github.com/ashishtiwari03/animint2-tests][Animint2 Tests – GitHub]] | [[https://ashishtiwari03.github.io/animint-gallery/][Animint Gallery]]
