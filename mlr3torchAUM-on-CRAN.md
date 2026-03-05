@@ -64,7 +64,7 @@ make them specific for your project.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS. 
-- **Aman Kashyap** : [GitHub Profile](https://github.com/AmanKashyap0807), **Medium Test Completed**: [PR - # Fix #4: Refactor batch samplers to remove duplication](https://github.com/tdhock/mlr3torchAUM/pull/8)
+- **Aman Kashyap** : [GitHub Profile](https://github.com/AmanKashyap0807), Easy-test [01](https://htmlpreview.github.io/?https://github.com/AmanKashyap0807/mlr3torchAUM-research/blob/main/Evaluation/typical-usage/01_typical_usage_reproduction.html) [02](https://htmlpreview.github.io/?https://github.com/AmanKashyap0807/mlr3torchAUM-research/blob/main/Evaluation/blog-reproduction/02_blog_reproduction.html), [Medium-test](https://github.com/tdhock/mlr3torchAUM/pull/8), Hard-test: In progress
 - **Aditya Bansal** : [github](https://github.com/adit-0132), [easy test 1](https://adit-0132.github.io/my-pages/Typical_usage.html), [medium test](https://github.com/tdhock/mlr3torchAUM/pull/11)
 - **Siddhesh Akole** : [Github](https://github.com/Siddd-hrr), [Easy-test](https://github.com/Siddd-hrr/rstats-gsoc2026-task--mlr3torchAUM-on-CRAN/blob/main/Easy-test/README.md), [Medium-test](https://github.com/tdhock/mlr3torchAUM/pull/12), [Hard-test](https://github.com/tdhock/mlr3torchAUM/pull/15)
 - **Aditya Karki** : [GitHub Profile](https://github.com/Aditya-karki1), [Easy-test](https://gist.github.com/Aditya-karki1/9b64de9ebcb44ea85cf06b302101350d), [Medium-test](https://github.com/tdhock/mlr3torchAUM/pull/9), [Hard-test](https://github.com/tdhock/mlr3torchAUM/pull/10)
