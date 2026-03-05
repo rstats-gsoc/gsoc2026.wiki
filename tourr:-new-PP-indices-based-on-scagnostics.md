@@ -43,4 +43,4 @@ Contributors, please do one or more of the following tests before contacting the
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
-- Jaydeep Pokhariya, [Github](https://github.com/Jaydeep869), [PR Link](https://github.com/ggobi/tourr/pull/140)
+- Jaydeep Pokhariya, [Github](https://github.com/Jaydeep869), [PR Link Easy and Medium](https://github.com/ggobi/tourr/pull/140)
