@@ -91,7 +91,7 @@ tutorials, e.g. [[https://developer.mozilla.org/en-US/Learn/Getting_started_with
 ** Mentors
 
 Please get in touch with EVALUATING MENTOR [[https://github.com/tdhock][Toby Dylan Hocking]]
-<toby.hocking@r-project.org> and Suhaani Agarwal <suhaani0707@gmail.com>
+<toby.hocking@r-project.org>,  Yufan Fei <yufanfei8@gmail.com>, and Suhaani Agarwal <suhaani0707@gmail.com>
 after completing at least one of the tests below.
 
 ** Tests
