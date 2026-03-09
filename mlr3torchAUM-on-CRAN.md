@@ -6,12 +6,18 @@ In real-world classification problems, there is often class imbalance
 * small minority of pixels with object to detect, large majority of background, in image segmentation.
 * small minority of rare words, large majority of frequent words, in large language models.
 
-
 ## Related work
 
 torch in R has weighted loss functions which can be useful when the test set and train set have different levels of class imbalance.
 ROC curves are often used for evaluation of imbalanced binary classification.
-A ROC curve can be optimized in gradient descent using [AUM loss](https://jmlr.org/papers/v24/21-0751.html),
+
+A standard baseline learner would be to use class weights in the torch loss or to do upsampling via
+https://mlr3pipelines.mlr-org.com/reference/mlr_pipeops_classbalancing.html
+
+Otherwise there is this blog post
+https://mlr-org.com/gallery/basic/2020-03-30-imbalanced-data/index.html
+
+The proposed project involves ROC curves, which can be optimized in gradient descent using [AUM loss](https://jmlr.org/papers/v24/21-0751.html),
 which is included in torch since 2025, `torch::nn_aum_loss()`.
 
 ## Details of your coding project
@@ -38,7 +44,7 @@ of the tests below.
 
 - EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the
   author of R packages mlr3torchAUM and aum.
-- Other Dev TODO.
+- Sebastian Fischer is auther of mlr3torch.
 
 ## Tests
 
