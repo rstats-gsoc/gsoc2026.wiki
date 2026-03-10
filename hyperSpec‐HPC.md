@@ -76,6 +76,5 @@ Contributors, please do one or more of the following tests before contacting the
 Contributors, please post a link to your test results here.
 
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
-- Tamaghna Chattopadhyay : [GitHub Profile link](https://github.com/shinigami-777), [Easy test](https://github.com/shinigami-777/hyperSpec-Tasks/tree/main/easy_task), [Medium Test](https://github.com/shinigami-777/hyperSpec-Tasks/tree/main/medium_task), [Hard Test]
-(https://github.com/shinigami-777/hyperSpec-Tasks/tree/main/hard_task).
+- Tamaghna Chattopadhyay : [GitHub Profile link](https://github.com/shinigami-777), [Easy test](https://github.com/shinigami-777/hyperSpec-Tasks/tree/main/easy_task), [Medium Test](https://github.com/shinigami-777/hyperSpec-Tasks/tree/main/medium_task), [Hard Test](https://github.com/shinigami-777/hyperSpec-Tasks/tree/main/hard_task).
 - J Shiva Shankar : [Github](https://github.com/STXRSHIVVA), [Easy Test](https://github.com/STXRSHIVVA/Hyper-spec/tree/main/hyperSpec-easy),[Medium Test](https://github.com/STXRSHIVVA/Hyper-spec/tree/main/hyperSpec-medium)
