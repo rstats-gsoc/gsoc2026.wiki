@@ -142,11 +142,12 @@ be selected.
   - use =tests_init()= to start the remote-controlled web browser.
   - use =animint2HTML()= to get the HTML rendered by the animint.js code.
     - parse the result to verify that the data are rendered to SVG. (look at other test-renderer-* files for examples)
-  - your code should show interaction, clickID()
+  - your code should show interaction, `clickID()`
   - show two windows,
     - a remote-controlled browser window rendering the data viz, 
     - and the R script/terminal that executes the test code.
-    - please try line by line execution so we can see the web browser before and after clickID()
+    - please try line by line execution so we can see the web browser before and after `clickID()` (this is an essential debugging skill)
+    - verbally discuss in your video what you expect each line of code to do, and point to and discuss the effects that the execution has in the web browser. (so we can see that you understand the code, and you understand how to debug with chromote)
 
 ** Solutions of tests
 
