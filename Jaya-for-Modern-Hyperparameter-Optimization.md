@@ -175,5 +175,5 @@ Students should submit their test results below:
 | ---------------- | -------------- | ------------ |
 |     |            |                |
 | Shalini Kumari   |  https://github.com/Shalinis1913 |      https://colab.research.google.com/drive/1uW-oEY6KS6-PF9SbeL6OIt9USnMbCxcP?usp=sharing OR https://github.com/Shalinis19137/Jaya-as-a-Modern-Hyperparameter-Optimization-Engine.git     |
-|                  |                |              |
+| Vaibhav Manihar  | https://github.com/vai-man | [Main Repo](https://github.com/Vai-Man/jaya-tests), [Easy Test](https://github.com/Vai-Man/jaya-tests/tree/main/Easy-Test), [Medium Test](https://github.com/Vai-Man/jaya-tests/tree/main/Medium-Test), [Hard Test](https://github.com/Vai-Man/jaya-tests/tree/main/Hard-Test) |
 
