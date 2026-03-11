@@ -7,27 +7,17 @@ The [[https://github.com/Rdatatable/data.table][data.table]] package is an inval
 data.table is one of the most widely used R packages.
 ** Details of your coding project
 
-Find one or more students to fix/close some of the hundreds of
-outstanding [[https://github.com/Rdatatable/data.table/issues][issues]]. 
+What do you want to work on?
 
-Maybe would be good to start with the [[https://github.com/Rdatatable/data.table/issues?q=is%3Aissue+is%3Aopen+label%3Abeginner-task][issues labeled as beginner-task]].
-
-It would be easier for me if a student approached and said something like : 
-
--  "I want to do some serious C at low level". I could then propose
-  something there.
--  "I want to write documentation/vignette/whitepaper". Then I could
-  suggest writing about data.table code that hasn't been written about
-  before.
--  "I want to close 100 issues, one per day".  Then maybe I could pick
-  the ones where that might be possible.
-- "I want to work on performance testing/ using atime for benchmarking". I will teach on how to use atime to check if reported data.table issues have been fixed. Look at [[https://github.com/tdhock/atime/issues][atime issues]] for a list of ideas.
+- close a bunch of outstanding [[https://github.com/Rdatatable/data.table/issues][issues]], one per day. Would be good to start with the [[https://github.com/Rdatatable/data.table/issues?q=is%3Aissue+is%3Aopen+label%3Abeginner-task][issues labeled as beginner-task]].
+- performance testing/ using atime for benchmarking: use atime to check if reported data.table performance issues have been fixed. Look at [[https://github.com/tdhock/atime/issues][atime issues]] for a list of ideas.
+- Instead of fixing issues, here is another idea, related to quality assurance. Currently data.table uses https://github.com/tdhock/data.table-revdeps
+for revdep checking (to ensure it continues to work with the packages which depend on it). That code is highly specific to data.table, and to the system on which it is deployed (SLURM on NAU monsoon super-computer). The idea would be to convert that code into a package (with docs and tests) with functions that could be used to revdep check any R package (not just data.table) on any computer (not just Monsoon). This would probably make the code more robust for data.table’s use case too.
 
 ** Tests
 
 Test is to find an [[https://github.com/Rdatatable/data.table/issues?q=is%3Aissue+is%3Aopen+label%3Abeginner-task][issue labeled as beginner-task]],
-- try to reproduce on your own computer, and report your results on
-  the issue (were you able to reproduce? or not?)
+- try to reproduce on your own computer, and report your results on the issue (were you able to reproduce? or not?)
 - create a PR which would close that issue.
 
 ** Mentors 
