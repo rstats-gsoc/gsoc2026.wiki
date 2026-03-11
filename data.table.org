@@ -4,7 +4,8 @@ The [[https://github.com/Rdatatable/data.table][data.table]] package is an inval
 
 ** Related work /impact
 
-data.table is one of the most widely used R packages.
+data.table is one of the most widely used R packages, with 1700+ other CRAN packages that depend on it, as of Mar 2026.
+
 ** Details of your coding project
 
 What do you want to work on?
