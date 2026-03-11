@@ -12,8 +12,7 @@ What do you want to work on?
 
 - close a bunch of outstanding [[https://github.com/Rdatatable/data.table/issues][issues]], one per day. Would be good to start with the [[https://github.com/Rdatatable/data.table/issues?q=is%3Aissue+is%3Aopen+label%3Abeginner-task][issues labeled as beginner-task]].
 - performance testing/ using atime for benchmarking: use atime to check if reported data.table performance issues have been fixed. Look at [[https://github.com/tdhock/atime/issues][atime issues]] for a list of ideas.
-- Instead of fixing issues, here is another idea, related to quality assurance. Currently data.table uses https://github.com/tdhock/data.table-revdeps
-for revdep checking (to ensure it continues to work with the packages which depend on it). That code is highly specific to data.table, and to the system on which it is deployed (SLURM on NAU monsoon super-computer). The idea would be to convert that code into a package (with docs and tests) with functions that could be used to revdep check any R package (not just data.table) on any computer (not just Monsoon). This would probably make the code more robust for data.table’s use case too.
+- Instead of fixing issues, here is another idea, related to quality assurance. Currently data.table uses https://github.com/tdhock/data.table-revdeps for revdep checking (to ensure it continues to work with the packages which depend on it). That code is highly specific to data.table, and to the system on which it is deployed (SLURM on NAU monsoon super-computer). The idea would be to convert that code into a package (with docs and tests) with functions that could be used to revdep check any R package (not just data.table) on any computer (not just Monsoon). This would probably make the code more robust for data.table’s use case too.
 
 ** Tests
 
