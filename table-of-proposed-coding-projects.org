@@ -20,6 +20,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[nicheR shiny]] | 350 | Potential contributor | ME Cobos, V Barve |  |
 | [[tourr: new PP indices based on scagnostics]] | 350 | Potential contributor | D Cook, J Leung | R |
 | [[ecotourism: update data package and create shiny app]] | 350 | Potential contributor | D Cook, L Cook | R |
+| [[Integrating Distributional Copula Regression into the gamboostLSS R package]] | 175 or 350 | Need contributor | A Strömer, T Kneib |  |
 
 
 Project ideas have a 'Status' column which describes the current
