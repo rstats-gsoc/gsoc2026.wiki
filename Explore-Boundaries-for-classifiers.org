@@ -1,4 +1,3 @@
-
 ## Background
 
 When working with classification problems, it is important to visualize the decision boundaries of a classification model to understand the method being used and to compare it with alternative approaches. 
@@ -6,7 +5,6 @@ When working with classification problems, it is important to visualize the deci
 The motivation for this project is to have an R package that allows users to explore decision boundaries for both existing and new classification methods. An initial approach is to define 2D scatter plots under different simulation scenarios, allowing exploration of various boundary characteristics. For example, we can examine how boundaries change with different levels of group variance, class imbalance, or model complexity, among others.
 
 Additionally, in high-dimensional settings, boundaries can be explored using tour methods for multivariate data visualization available in the tourr package, which allows users to explore the high-dimensional structure of the data and the resulting model fits.
-
 
 ## Related work
 
