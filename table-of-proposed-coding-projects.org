@@ -21,6 +21,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[tourr: new PP indices based on scagnostics]] | 350 | Potential contributor | D Cook, J Leung | R |
 | [[ecotourism: update data package and create shiny app]] | 350 | Potential contributor | D Cook, L Cook | R |
 | [[Integrating Distributional Copula Regression into the gamboostLSS Package]] | 175 or 350 | Need contributor | A Strömer, T Kneib |  |
+| [[classbound: Explore Boundaries for classifiers]] | 350 | Need contributor | N da Silva, I Alvarez-Castro |  R |
 
 
 Project ideas have a 'Status' column which describes the current
