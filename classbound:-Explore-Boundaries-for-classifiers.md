@@ -53,7 +53,7 @@ Contributors, please contact mentors below after completing at least one
 of the tests below.
 
 - EVALUATING MENTOR: Natalia da Silva <natalia.dasilva@fcea.edu.uy> is a Statistician  and is the author of R packages `PPforest`, `PPtreeExt` among others and was contributor of GSOC in 2017 edition. Webpage: <https://natydasilva.github.io/natydasilva/>
-- Co-mentor: Ignacio Alvarez-Castro <ignacio.alvarez@fcea.edu.uy> is an expert in statistics and has collaborated in `preDose`, `SpICE` and `jitter2D` which are not available on CRAN and are under development.
+- Co-mentor: Ignacio Alvarez-Castro <ignacio.alvarez@fcea.edu.uy> is an expert in statistics and has collaborated in `preDose`, `SpICE` and `jitter2D` which are not available on CRAN and are under development. Webpage: <https://nachalca.github.io/nacho-pagina/>
 
 ## Tests
 
