@@ -81,3 +81,4 @@ paragraph summarising your observations.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+Aditya Karki, github.com/Aditya-karki1, github.com/Aditya-karki1/gsoc-gamboostLSS-test
