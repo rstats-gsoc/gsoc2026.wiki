@@ -59,6 +59,7 @@ contacting the mentors above. Doing more hard tests makes you more likely to be 
 
 
 ## Solutions of tests
+IMPORTANT: please avoid using AI code generation tools (Copilot, Claude, etc) for this project. If your test results seem to be AI-generated, then you will probably not be selected as a contributor for this project.
 
 Contributors, please post a link to your test results here.
 - Chandraveer Singh, https://github.com/Chandraveersingh1717, https://github.com/mlverse/torchvision/pull/292, 
