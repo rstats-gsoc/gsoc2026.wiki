@@ -170,4 +170,4 @@ Contributors, please post a link to your test results here.
  - Samiksha Sharma - [(https://samiksha22911.github.io/prime_test_folder/)]
  - Ashish Tiwari -- [[https://github.com/ashishtiwari03/animint2-tests][Animint2 Tests – GitHub]] | [[https://ashishtiwari03.github.io/animint-gallery/][Animint Gallery]]
  - *Nandani Aggarwal* -- [[https://github.com/NandaniAggarwal/animint_R/blob/main/README.md][Solutions]]
- - Nishita Shah – Student Marks + Gradient Descent – [viz](https://nishita-shah1.github.io/animint-viz/) | [source](https://github.com/Nishita-shah1/animint/blob/main/figure-combined.R)
+* Nishita Shah – Student Marks + Gradient Descent – [viz](https://nishita-shah1.github.io/animint-viz/) | [source](https://github.com/Nishita-shah1/animint/blob/main/figure-combined.R)
