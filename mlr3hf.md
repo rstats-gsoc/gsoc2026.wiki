@@ -17,6 +17,7 @@ It would be nice to be able to download data from Hugging face and get a Task.
 - function `htsk()` like `otsk()`
 - support for classification and regression
 - docs in Rd + vignettes
+- Caching of datasets
 - tests
 
 ## Tests
