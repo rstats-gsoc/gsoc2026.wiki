@@ -22,7 +22,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[ecotourism: update data package and create shiny app]] | 350 | Potential contributor | D Cook, L Cook | R |
 | [[Integrating Distributional Copula Regression into the gamboostLSS Package]] | 175 or 350 | Need contributor | A Strömer, T Kneib |  |
 | [[classbound: Explore Boundaries for classifiers]] | 350 | Potential contributor | N da Silva, I Alvarez-Castro |  JavaScript |
-
+| [[robStatTM Robust Statistics made available via RPy2 wrappers to python]] | 350 | Potential contributor | Doug Martin, M Salibian-Barrera, B Peterson | 175 OR 350 | 
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
