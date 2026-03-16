@@ -71,4 +71,13 @@ There isn't a GitHub Pages site here.
 
 - Omar GUENOUN, https://github.com/OGuenoun, https://github.com/OGuenoun/torchGSOC_tests.
 
+
+**GitHub Profile:** [Derrick Unleashed](https://github.com/DerrickUnleashed)
+
+- **Pull Requests:**
+  - [Easy](https://github.com/mlverse/torchvision/pull/301)
+  - [Medium](https://github.com/mlverse/torchvision/pull/302)
+  - [Hard 1](https://github.com/mlverse/torchvision/pull/303)
+  - [Hard 2](https://github.com/mlverse/torchvision/pull/304)
+
 If you're trying to publish one, [read the full documentation](https://help.github.com/pages/) to learn how to set up GitHub Pages for your repository, organization, or user account
