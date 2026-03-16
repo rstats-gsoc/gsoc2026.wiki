@@ -72,7 +72,7 @@ There isn't a GitHub Pages site here.
 - Omar GUENOUN, https://github.com/OGuenoun, https://github.com/OGuenoun/torchGSOC_tests.
 
 
-**GitHub Profile:** [Derrick Unleashed](https://github.com/DerrickUnleashed)
+**GitHub Profile:** [Derrick Richard](https://github.com/DerrickUnleashed)
 
 - **Pull Requests:**
   - [Easy](https://github.com/mlverse/torchvision/pull/301)
