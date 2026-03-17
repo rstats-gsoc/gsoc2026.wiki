@@ -45,3 +45,4 @@ Contributors, please post a link to your test results here.
   RESULTS.
 - Jaydeep Pokhariya, [Github](https://github.com/Jaydeep869), [PR For Easy and Medium Test](https://github.com/ggobi/tourr/pull/140), [Hard Test](https://github.com/Jaydeep869/tourr-hard-test)
 - Vaibhav Manihar, [Github](https://github.com/vai-man), [PR for Easy and Medium Tests](https://github.com/ggobi/tourr/pull/141), [Hard Test Gist](https://gist.github.com/Vai-Man/1831cf8cf31b08a602cb48331b519cab)
+- Tina Rashid Jafari, [Github](https://github.com/Tinarj), [Pull Request for Easy and Medium Tests](https://github.com/ggobi/tourr/pull/142), [Hard Test](https://github.com/Tinarj/tourr_hard_task)
