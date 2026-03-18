@@ -58,4 +58,5 @@ contacting the mentors above.
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
-- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS. 
+- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
+- **Pratik Bangerwa**, [GitHub Profile](https://github.com/Delta17920), [Test Results](https://github.com/Delta17920/mlr3) 
