@@ -1,6 +1,6 @@
 ## **Background**
 
-The RobStatTM R package, available at [https://CRAN.R-project.org/package=RobStatTM]([https://CRAN.R-project.org/package=RobStatTM]), contains a wide variety of modern robust estimation methods including those for regression, covariance matrices, principal components, and time series among others. The package provides support for computing the robust estimators discussed in the 2019 2’nd edition of the book *Robust Statistics: Theory and Methods (with R)*[^1].
+The RobStatTM R package, available at [https://CRAN.R-project.org/package=RobStatTM](https://CRAN.R-project.org/package=RobStatTM), contains a wide variety of modern robust estimation methods including those for regression, covariance matrices, principal components, and time series among others. The package provides support for computing the robust estimators discussed in the 2019 2’nd edition of the book *Robust Statistics: Theory and Methods (with R)*[^1].
 
 While RobStatTM serves the needs of a wide range of R users, it has not been used very much by those in the Data Science and Machine Learning communities whose primary programming language is Python. Successful completion of this project has the potential to considerably increase the use of modern statistical methods in those communities. Modern Data Science teams at many firms are comfortable using both R and Python, and can make use of tools which provide functionality in both languages.
 
