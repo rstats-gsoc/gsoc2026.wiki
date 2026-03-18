@@ -54,6 +54,9 @@ contacting the mentors above.
 - Easy: run changepoint or binsegRcpp on your data of choice, and plot the results.
 - Medium: run two algos on two data sets and make a plot that shows differences between algos.
 - Hard: run penaltyLearning::IntervalRegressionCV on neuroblastoma data. Code a train/test split and compute test accuracy and ROC curves.
+  – comparison with constant penalty baseline, and BIC, add those as other curves on ROC plot.
+  – use K-fold CV on labels, instead of a single train/test split.
+  – please read my tutorial. https://tdhock.github.io/change-tutorial/Supervised.html
 
 ## Solutions of tests
 
