@@ -85,3 +85,5 @@ Contributors, please post a link to your test results here.
 * Aditya Karki, https://github.com/Aditya-karki1, https://github.com/Aditya-karki1/gsoc-gamboostLSS-test
 
 * Bjarne Herbst, https://github.com/bjarneh22, https://github.com/bjarneh22/gamboostLSS_tests
+
+* Mankameshwar Mishra, https://github.com/mankameshwarmishra5-cmd, https://github.com/mankameshwarmishra5-cmd/gamboostLSS-project
