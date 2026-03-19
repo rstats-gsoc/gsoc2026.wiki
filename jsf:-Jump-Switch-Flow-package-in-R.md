@@ -41,7 +41,7 @@ A functional jump-switch-flow package for use in simulating non-linear dynamical
 Contributors, please do one or more of the following tests before
 contacting the mentors above.
 
-* Easy: Fork the [` repo](https://github.com/DGermano8/jsf) and create a Quarto file `example.qmd` in the package root which shows the usage of the package, such as that is demonstrated in the package documentation.
+* Easy: Fork the [`jsf` repo](https://github.com/DGermano8/jsf) and create a Quarto file `example.qmd` in the package root which shows the usage of the package, such as that is demonstrated in the package documentation.
 * Medium: Create a basic package which uses some python code using the `reticulate` package.
 * Hard: In the basic package from the medium step, create a function which performs a stochastic simulation of a birth and death process, and compare this to the ` output from python. Note for this test that the jsf output does not need to come through reticulate - it can be pre-computed and loaded in as an R object. Create a plot that shows the difference in the birth and death processes as a function of the growth and death rates.
 
