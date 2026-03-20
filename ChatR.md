@@ -34,13 +34,6 @@ We anticipate that these skills will help developers across IDEs to implement co
   * **EVALUATING**
 * Francisco Andrade <francisco.l.andrade@proton.me>:  R programmer, applied mathematician with experience in optimization and an interest in machine learning and LLM.
 
-MENTORS: fill in this part. each project needs 2 mentors. One should
-be an expert R programmer with previous package development
-experience, and the other can be a domain expert in some other field
-or application area (optimization, bioinformatics, machine learning,
-data viz, etc). Ideally one of the two mentors should have previous
-experience with GSOC (either as a contributor or mentor). Please provide
-contact info for each mentor, along with qualifications.
 
 ## Testing
 
