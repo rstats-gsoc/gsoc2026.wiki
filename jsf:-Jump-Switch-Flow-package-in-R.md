@@ -48,5 +48,4 @@ contacting the mentors above.
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
-- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
-  RESULTS.
+- Vaibhav Manihar, [Github](https://github.com/vai-man), [Test Results](https://github.com/Vai-Man/jsf-tests)
