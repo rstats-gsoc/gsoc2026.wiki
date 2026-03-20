@@ -32,7 +32,7 @@ We anticipate that these skills will help developers across IDEs to implement co
 
 * Michael Lawrence: Expert R programmer, member of R core, long history of package contribution, 2025 GSoC mentor
   * **EVALUATING**
-* Francisco:
+* Francisco <francisco.l.andrade@proton.me>:  R programmer, applied mathematician with experience in optimization and an interest in machine learning and LLM.
 
 MENTORS: fill in this part. each project needs 2 mentors. One should
 be an expert R programmer with previous package development
