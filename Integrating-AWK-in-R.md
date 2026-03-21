@@ -102,3 +102,4 @@ Show the output of your translation function.  Then run fread() while feeding in
 Contributors, please post a link to your test results here.
 
 * Paresh Madav | [Github](https://github.com/paresh0805) | [Test Solutions](https://github.com/paresh0805/awk-r-integration-gsoc)
+* Vaibhav Manihar, [Profile](https://github.com/vai-man), [Test Solutions](https://github.com/Vai-Man/awk-tests)
