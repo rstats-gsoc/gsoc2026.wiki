@@ -25,6 +25,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[classbound: Explore Boundaries for classifiers]] | 350 | Need contributor | N da Silva, I Alvarez-Castro |  JavaScript |
 | [[robStatTM Robust Statistics made available via RPy2 wrappers to python]] | 175 or350 | Potential contributor | Doug Martin, M Salibian-Barrera, B Peterson | python | 
 | [[jsf: Jump-Switch-Flow package in R]] | 350 | Need contributor | M Lydeamore, D Germano | python |
+| [[Integrating AWK in R]] | 175 or 350 | Need contributor | D Shilane, T Hocking | AWK |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
