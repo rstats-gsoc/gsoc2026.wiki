@@ -171,5 +171,6 @@ Contributors, please post a link to your test results here.
  - Ashish Tiwari -- [[https://github.com/ashishtiwari03/animint2-tests][Animint2 Tests – GitHub]] | [[https://ashishtiwari03.github.io/animint-gallery/][Animint Gallery]]
  - *Nandani Aggarwal* -- [[https://github.com/NandaniAggarwal/animint_R/blob/main/README.md][Solutions]]
  - *Nishita Shah* -- [[https://nishita-shah1.github.io/animint-viz/][Student Marks + Gradient Descent]] | [[https://github.com/Nishita-shah1/animint/blob/main/figure-combined.R][Source]]
+ - *Nishita Shah* -- [[https://Nishita-shah1.github.io/bisection-animint/][Bisection Method]] | [[https://github.com/Nishita-shah1/bisection-animint/blob/main/bisection_animint.R][Source]]
  - Aasma Gupta -- [[https://AasmaGupta.github.io/gsoc-viz-deploy][gsocOrgs Visualization]] | [[https://github.com/AasmaGupta/gsoc-viz][Source]]
  - Aasma Gupta -- [[https://aasmagupta.github.io/newton-rhapson-method/][Newton-Raphson Method]] | [[https://github.com/AasmaGupta/newton-rhapson-method][GitHub]] | [[https://github.com/AasmaGupta/newton-rhapson-method/blob/main/medium.r][Source]]
