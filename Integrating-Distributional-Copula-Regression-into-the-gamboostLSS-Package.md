@@ -74,7 +74,7 @@ Submit a short R script with comments.
    via `plot()`
 
 Submit an R script with comments explaining each step and a short 
-paragraph summarising your observations. testing
+paragraph summarising your observations.
 
 ## Solutions of tests
 
