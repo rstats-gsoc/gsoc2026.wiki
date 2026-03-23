@@ -63,4 +63,4 @@ contacting the mentors above.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 - **Pratik Bangerwa**, [GitHub Profile](https://github.com/Delta17920), [Test Results](https://github.com/Delta17920/mlr3) 
-Huy Nhat Minh Nguyen | [Github](https://github.com/sleepysnorlax05) | [Solutions for all 3 tests](https://github.com/sleepysnorlax05/mlr3changepoint)  
+- Huy Nhat Minh Nguyen | [Github](https://github.com/sleepysnorlax05) | [Solutions for all 3 tests](https://github.com/sleepysnorlax05/mlr3changepoint)  
