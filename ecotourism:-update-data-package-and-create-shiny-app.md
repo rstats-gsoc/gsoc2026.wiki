@@ -40,16 +40,13 @@ Contributors, please post a link to your test results here.
 - **Tripti** - GITHUB PROFILE: [Tripti-44](https://github.com/Tripti-44) Easy Task: [Live Tutorial.html](https://tripti-44.github.io/ecotourism-easy-task/tutorial.html) |  [Live Tutorial Solution](https://tripti-44.github.io/ecotourism-easy-task/) | [GitHub Repository with .qmd file](https://github.com/Tripti-44/ecotourism-easy-task) Medium Task: [Live Deployed Shiny App](https://tripti-44.shinyapps.io/medium_task/) | [GitHub Repository](https://github.com/Tripti-44/ecotourism-medium-task) Hard Task: [My Journey for hard task](https://tripti-44.github.io/ecotourism-hard-task/) | [GitHub Repository](https://github.com/Tripti-44/ecotourism-hard-task)
 - **Aditya Bansal** : [github](https://github.com/adit-0132), [Test Repo](https://github.com/adit-0132/ecotourism-tests) , [easy test](https://adit-0132.github.io/ecotourism-tests/tutorial%20-%20easy%20test/ecotourism_tutorial.html)->[solution file](https://adit-0132.github.io/ecotourism-tests/tutorial%20-%20easy%20test/ecotourism_tutorialsol.html), [medium test](https://adit018.shinyapps.io/ecotourism-tests/), [hard test](https://adit-0132.github.io/ecotourism-tests/hardtest/hard_test.html) -> [R function](https://github.com/adit-0132/ecotourism-tests/blob/main/hardtest/predict_best_sighting_times.R)
 - **Mahjabin Siddika Oyshi** – GITHUB PROFILE: [mahjabinoyshi](https://github.com/mahjabinoyshi) Easy Task: [Ecotourism Tutorial](https://mahjabinoyshi.github.io/ecotourism-gsoc-tests/ecotourism_tutorial.html)(html) | Source:(https://github.com/mahjabinoyshi/ecotourism-gsoc-tests) | Medium Task : [Create a Shiny App] (https://mahjabinoyshi.shinyapps.io/ecotourism-medium-task-oyshi/) |(https://github.com/mahjabinoyshi/ecotourism-gsoc-tests/blob/main/app.r) | Hard Task:(https://github.com/mahjabinoyshi/ecotourism-gsoc-tests/blob/main/Hard%20Task.R)
-- Vajinder Kaur – GITHUB PROFILE: https://github.com/VajinderKaur  
-
-Easy Task:  
-Ecotourism Tutorial (HTML): https://vajinderkaur.github.io/ecotourism-glowworm-tutorial/easy-task/ecotourism_tutorialsol.html  
-RPubs Version: https://rpubs.com/VajinderKaur/ecotourism-joinlesson  
-
-Medium Task:  
-Live Shiny App: https://okinawa.shinyapps.io/ecotourism_tour/  
-GitHub Repository: https://github.com/VajinderKaur/ecotourism-glowworm-tutorial  
-
-Hard Task:  
-RPubs Explanation: https://rpubs.com/VajinderKaur/predict-ecotourism  
-R Function (GitHub): https://github.com/VajinderKaur/ecotourism-glowworm-tutorial/blob/main/hard-task/predict_best_spotting.R  
+- Vajinder Kaur – GITHUB PROFILE: https://github.com/VajinderKaur 
+                  GitHub Repository: https://github.com/VajinderKaur/ecotourism-glowworm-tutorial   
+  **Easy Task:**
+    Ecotourism Tutorial (HTML): https://vajinderkaur.github.io/ecotourism-glowworm-tutorial/easy-task/ecotourism_tutorialsol.html  
+    RPubs Version: https://rpubs.com/VajinderKaur/ecotourism-joinlesson  
+  **Medium Task:**  
+    Live Shiny App: https://okinawa.shinyapps.io/ecotourism_tour/  
+  **Hard Task:**  
+    RPubs Explanation: https://rpubs.com/VajinderKaur/predict-ecotourism  
+    R Function (GitHub): https://github.com/VajinderKaur/ecotourism-glowworm-tutorial/blob/main/hard-task/predict_best_spotting.R  
