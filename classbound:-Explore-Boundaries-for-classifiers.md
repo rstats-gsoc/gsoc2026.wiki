@@ -72,3 +72,4 @@ contacting the mentors above.
 Contributors, please post a link to your test results here.
 
 - Vaibhav Manihar, [GitHub](https://github.com/vai-man), [Test Results](https://github.com/Vai-Man/classbound-tests), Easy Test [PR](https://github.com/natydasilva/classbound/pull/1), [Medium Test](https://github.com/Vai-Man/classbound-tests/tree/main/medium-test), Hard Test [PR](https://github.com/natydasilva/classbound/pull/2)
+- **Pratik Bangerwa**, [GitHub](https://github.com/delta17920), [Test Repo](https://github.com/Delta17920/r_classbound)
