@@ -141,3 +141,6 @@ Contributors, please post a link to your test results here.
 - Mariana Castaneda Guzman:
   - Github Profile: [castanedaM](https://github.com/castanedaM)
   - Test Solutions: [easy](https://github.com/castanedaM/nicheR_GSoC_2026_test_solutions/blob/main/easy_test_solution.R), [medium](https://github.com/castanedaM/nicheR_GSoC_2026_test_solutions/blob/main/medium_test_solution.R), and [hard](https://github.com/castanedaM/nicheR_GSoC_2026_test_solutions/tree/main/HardTestSolution).
+- Anna Ly:
+  - Github Profile: [annahuynhly](https://github.com/annahuynhly)
+  - Test Solutions: [Easy](https://github.com/annahuynhly/nicheR_experiment/blob/main/misc/experiment.R), [Hard](https://github.com/annahuynhly/nicheR_experiment).
