@@ -29,6 +29,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Generalized changepoint regression]] | 350 | Potential contributor | R Killick, C Gallagher | R, C
 | [[Multilingual documentation of R packages]] | 175 or 350 | Potential contributor | H Turner, E Campitelli |  R
 | [[Adding confidence intervals for changepoint detection]] | 350 | Potential contributor | O Li, R Killick | R, C
+| [[ChatR]] | 350 | Potential contributor | M Lawrence, F Andrade | R, Python
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
