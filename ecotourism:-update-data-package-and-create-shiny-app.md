@@ -46,4 +46,4 @@ Contributors, please post a link to your test results here.
 
 - **Atharv Raskar** : [github](https://github.com/atharv-1511/), Easy Task (https://github.com/atharv-1511/ecotourism-gsoc-2026/tree/main/easy-task), Medium Task (https://github.com/atharv-1511/ecotourism-gsoc-2026/tree/main/medium-task), Shiny App (https://ecotourism-atharvraskar.shinyapps.io/medium-task/), Hard Task (https://github.com/atharv-1511/ecotourism-gsoc-2026/tree/main/hard-task)
 
-- ** Javad Vahdat Atashgah ** [GitHub](https://github.com/vahdatjavad/ecotourism-GSOC2026) -- [Easy, Medium, Hard](https://nvix0x-javad-vahdat.shinyapps.io/ecotourism-gsoc2026/)
+- **Javad Vahdat Atashgah** [GitHub](https://github.com/vahdatjavad/ecotourism-GSOC2026) -- [Easy, Medium, Hard](https://nvix0x-javad-vahdat.shinyapps.io/ecotourism-gsoc2026/)
