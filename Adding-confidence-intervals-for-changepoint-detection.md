@@ -42,3 +42,4 @@ Hard: Wrap your easy task into an `R` function that takes arguments to fit a cha
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+- **Pratik Bangerwa** | [GitHub Profile](https://github.com/Delta17920) | [Test Solutions](https://github.com/Delta17920/chngpoint)
