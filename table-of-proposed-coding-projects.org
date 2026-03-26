@@ -27,6 +27,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[jsf: Jump-Switch-Flow package in R]] | 350 | Need contributor | M Lydeamore, D Germano | python |
 | [[Integrating AWK in R]] | 175 or 350 | Need contributor | D Shilane, T Hocking | AWK |
 | [[Generalized changepoint regression]] | 350 | Potential contributor | R Killick, C Gallagher | R, C
+| [[Multilingual documentation of R packages]] | 175 or 350 | Potential contributor | H Turner, E Campitelli |  R
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
