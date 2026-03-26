@@ -45,5 +45,3 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 - **Pratik Bangerwa** | [GitHub Profile](https://github.com/Delta17920) | [Test Solutions](https://github.com/Delta17920/chngpoint)
-
-- **Atharv Raskar** - Profile- (https://github.com/atharv-1511/), [Repo]- (https://github.com/atharv-1511/GCR-GSoC-2026), Easy Test [AR Changepoint Detection using EnvCpt Non-exported Functions]- (https://github.com/atharv-1511/GCR-GSoC-2026/blob/main/easy_test.R), Medium Test [EnvCpt Test Coverage - 118 Comprehensive Tests (PR #17)]- (https://github.com/rkillick/EnvCpt/pull/17), Hard Test [arcpt Package - Changepoint Detection in Regression Models (v0.2.0)]- (https://github.com/atharv-1511/arcpt)
