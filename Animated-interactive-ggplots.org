@@ -173,7 +173,7 @@ Contributors, please post a link to your test results here.
  - *Nishita Shah* -- [[https://nishita-shah1.github.io/animint-viz/][Gradient Descent Visualization]] | [[https://github.com/Nishita-shah1/animint/blob/main/figure-combined.R][Source]]
  - *Nishita Shah* -- [[https://Nishita-shah1.github.io/bisection-animint/][Bisection Method]] | [[https://github.com/Nishita-shah1/bisection-animint/blob/main/bisection_animint.R][Source]]
  - *Nishita Shah* -- [[https://Nishita-shah1.github.io/animation-ports-gallery/][Animation Gallery]] | [[https://github.com/Nishita-shah1/animation-ports-gallery][Source]]
- - *Nishita Shah* -- [[https://github.com/animint/animint2/pull/315][Pull Request] | [[https://youtu.be/CWurjqqPWLA][Video]]
+ - *Nishita Shah* -- [[https://github.com/animint/animint2/pull/315][Pull Request]] | [[https://youtu.be/CWurjqqPWLA][Video]]
  - Aasma Gupta -- [[https://AasmaGupta.github.io/gsoc-viz-deploy][gsocOrgs Visualization]] | [[https://github.com/AasmaGupta/gsoc-viz][Source]]
  - Aasma Gupta -- [[https://aasmagupta.github.io/newton-rhapson-method/][Newton-Raphson Method]] | [[https://github.com/AasmaGupta/newton-rhapson-method][GitHub]] | [[https://github.com/AasmaGupta/newton-rhapson-method/blob/main/medium.r][Source]]
  - *Rounak Das* -- [[https://github.com/AZ9tumas/r-testing/blob/main/README.md][Solutions]] | [[https://github.com/AZ9tumas][Github]]
