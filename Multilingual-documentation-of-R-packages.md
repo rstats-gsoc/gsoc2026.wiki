@@ -68,3 +68,4 @@ This is because we don't want to have to re-document with roxygen2 every time.
 
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
+* Aditya Karki, https://github.com/Aditya-karki1, https://github.com/Aditya-karki1/gsocprop
