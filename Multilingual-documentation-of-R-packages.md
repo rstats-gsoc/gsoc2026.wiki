@@ -71,4 +71,4 @@ Contributors, please post a link to your test results here.
 * Aditya Karki, https://github.com/Aditya-karki1, https://github.com/Aditya-karki1/gsocprop
 * Pratish, https://github.com/pratishrai, https://github.com/pratishrai/prop
 * Mahjabin Siddika Oyshi,https://github.com/mahjabinoyshi , https://github.com/mahjabinoyshi/gsocprop
-Abhishek Kumar, https://github.com/abh236, https://github.com/abh236/gsocProp-R-
+* Abhishek Kumar, https://github.com/abh236, https://github.com/abh236/gsocProp-R-
