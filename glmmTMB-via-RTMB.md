@@ -65,5 +65,6 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 1) Name: Siddhesh Akole , [GITHUB PROFILE: "Siddd-hrr"](https://github.com/Siddd-hrr), [Easy-test](https://github.com/Siddd-hrr/rstats-gsoc2026-task--glmmTMB-via-RTMB-/blob/main/README.md), [Medium-test](https://github.com/Siddd-hrr/rstats-gsoc2026-task--glmmTMB-via-RTMB-/blob/main/README.md), [Hard-test](https://github.com/Siddd-hrr/rstats-gsoc2026-task--glmmTMB-via-RTMB-/blob/main/README.md)
+2) Divit Purwar, [GitHub Profile](https://github.com/DivitP), [Test Results](https://github.com/DivitP/r-gsoc26-glmmTMB-via-RTMB-task)
 
 
