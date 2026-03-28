@@ -27,7 +27,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[jsf: Jump-Switch-Flow package in R]] | 350 | Need contributor | M Lydeamore, D Germano | python |
 | [[Integrating AWK in R]] | 175 or 350 | Need contributor | D Shilane, T Hocking | AWK |
 | [[Generalized changepoint regression]] | 350 | Potential contributor | R Killick, C Gallagher | R, C
-| [[Multilingual documentation of R packages]] | 175 or 350 | Need contributor | H Turner, E Campitelli |  R
+| [[Multilingual documentation of R packages]] | 175 or 350 | Potential contributor | H Turner, E Campitelli |  R
 | [[Adding confidence intervals for changepoint detection]] | 350 | Potential contributor | O Li, R Killick | R, C
 | [[ChatR]] | 350 | Potential contributor | M Lawrence, F Andrade | R, Python
 
