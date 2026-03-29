@@ -72,4 +72,4 @@ Contributors, please post a link to your test results here.
 * Pratish, https://github.com/pratishrai, https://github.com/pratishrai/prop
 * Mahjabin Siddika Oyshi,https://github.com/mahjabinoyshi , https://github.com/mahjabinoyshi/gsocprop
 * Abhishek Kumar, https://github.com/abh236, https://github.com/abh236/gsocProp-R-
-* Aditya Bansal, [github profile](https://github.com/adit-0132), [Test results repo](https://github.com/adit-0132/multilingual-docs)
+* Aditya Bansal, [github profile](https://github.com/adit-0132), [Test results repo](https://github.com/adit-0132/multilingual-docs), [Write up](https://adit-0132.github.io/multilingual-docs/gsocproposal-process.html)
