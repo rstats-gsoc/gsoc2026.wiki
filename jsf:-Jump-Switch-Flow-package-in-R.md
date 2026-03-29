@@ -52,4 +52,6 @@ Contributors, please post a link to your test results here.
 - **Pratik Bangerwa** | [GitHub Profile](https://github.com/Delta17920) | [Test Solutions](https://github.com/Delta17920/jsf_py) | [Live Demo](https://delta17920.github.io/jsf_py/easy/example.html)
 - shayna khan,[Github]https://github.com/shaynakhan019-sudo/jsf, [test solutions] https://github.com/shaynakhan019-sudo/jsf
 <img width="640" height="480" alt="birth_death_plot" src="https://github.com/user-attachments/assets/36de4b90-0c60-46e5-ab30-cc211a81bce9" />
+- Jagna Wnuk, [Github-profile](https://github.com/foggy-froggie) [Test Solution Easy]
+(https://github.com/foggy-froggie/BnDSimulation) [Test Solution Medium, Hard] (https://github.com/foggy-froggie/jsf)
  
