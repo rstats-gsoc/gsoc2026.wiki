@@ -162,9 +162,9 @@ Contributors, please post a link to your test results here.
  - Aviral Sapra -- [[https://aviral0013.github.io/animation-examples-gallery/][Animation_Gallery]] | [[https://github.com/AviraL0013/animation-examples-gallery/tree/gh-pages][Source]]
  - Aviral Sapra -- [[https://github.com/animint/animint2/pull/304][testhat unit test]] 
 
- - Aakriti Kushwaha -- [[https://github.com/aakritixyz/animint-tests][Animint Tests – GitHub]]
+ - Aakriti Kushwaha -- [[https://github.com/aakritixyz/animint-tests][Solutions]] , [[https://github.com/aakritixyz][GitHub]]
 
- - *Prateek Kalwar* - [[https://github.com/prateek-kalwar-95/r/blob/main/README.md][Solutions]] , [[https://github.com/prateek-kalwar-95][Github]]
+ - *Prateek Kalwar* - [[https://github.com/prateek-kalwar-95/r/blob/main/README.md][Solutions]] | [[https://github.com/prateek-kalwar-95][Github]]
  - Aryan Singh, [[https://github.com/Aryan-SINGH-GIT/animated-interactive-ggplots/blob/master/README.md][Tests-Solution]]
  - *Gaurav Chaudhary* -- [[https://github.com/ANAMASGARD/r][Solutions]] , [[https://github.com/ANAMASGARD][Github]]
  - Samiksha Sharma - [(https://samiksha22911.github.io/prime_test_folder/)]
