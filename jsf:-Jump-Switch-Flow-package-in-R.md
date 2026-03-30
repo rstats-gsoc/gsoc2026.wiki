@@ -48,7 +48,7 @@ contacting the mentors above.
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
-- Devwill2 [Github](https://github.com/Devwill2) [rjsf-birth-death/](https://vibdev.shinyapps.io/rjsf-birth-death) 
+- Devwill2 [Github](https://github.com/Devwill2) [live site hosted on Shiny](https://vibdev.shinyapps.io/rjsf-birth-death) 
  [repo link](https://github.com/Devwill2/rjsf)
 - Vaibhav Manihar, [Github](https://github.com/vai-man), [Test Results](https://github.com/Vai-Man/jsf-tests)
 - **Pratik Bangerwa** | [GitHub Profile](https://github.com/Delta17920) | [Test Solutions](https://github.com/Delta17920/jsf_py) | [Live Demo](https://delta17920.github.io/jsf_py/easy/example.html)
