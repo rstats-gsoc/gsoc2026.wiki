@@ -144,3 +144,6 @@ Contributors, please post a link to your test results here.
 - Anna Ly:
   - Github Profile: [annahuynhly](https://github.com/annahuynhly)
   - Test Solutions: [Easy](https://github.com/annahuynhly/nicheR_experiment/blob/main/misc/experiment.R), [Hard](https://github.com/annahuynhly/nicheR_experiment).
+- Kathrina Elangbam:
+  - Github Profile: [Profile Link](https://github.com/Kathrina-dev)
+  - Test Solutions: [easy, medium & hard test](https://github.com/Kathrina-dev/nicheR-climate-explorer)
