@@ -1,14 +1,15 @@
 ** AI policy
 Copied from [[https://github.com/rust-lang/google-summer-of-code/edit/main/gsoc/README.md][Rust project]], with modifications.
 
-In general, please examine the [[https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA][Guidance for GSoC Contributors using AI tooling in GSoC 2026]] by Google and try to abide by its recommendations.
+In general, please examine the [[https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA][Guidance for GSoC Contributors using AI tooling in GSoC 2026]] by Google and abide by its recommendations.
+Also please read [[https://406.fail/][ERROR 406i: AI_SLOP_DETECTED]], which explains how if you copy code from AI, it is a waste of time for both you and your mentor.
 
 We provide more recommendations on using AI for writing proposals and sending code contributions below.
 The TLDR is:
 
 - Do not use AI to generate proposal text.
-- Please avoid copying from AI for code contributions (AI-generated code is often repetitive, confusing and incorrect), and read https://406.fail/
-- If you do use AI for your code contributions (Copilot, Claude Code, etc), at least let your mentor know about it in the PR comments, and ensure that you fully understand the generated code.
+- Please avoid copying from AI for code contributions (AI-generated code is often repetitive, confusing and incorrect).
+- If you do copy from AI, at least let your mentor know about it.
 
 Remember, we are interested in seeing *your work* and *your thinking*, since *you* are applying to do the project — not the AI!
 
