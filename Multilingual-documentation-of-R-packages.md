@@ -74,3 +74,4 @@ Contributors, please post a link to your test results here.
 * Abhishek Kumar, https://github.com/abh236, https://github.com/abh236/gsocProp-R-
 * Aditya Bansal, [github profile](https://github.com/adit-0132), [Test results repo](https://github.com/adit-0132/multilingual-docs), [Write up](https://adit-0132.github.io/multilingual-docs/gsocproposal-process.html)
 * Raina Ajit John, https://github.com/rainaajitjohn1-del, https://github.com/rainaajitjohn1-del/gsocprop
+* Sai Parate, https://github.com/paratesai316/ , https://github.com/paratesai316/gsocprop-R
