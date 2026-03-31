@@ -46,6 +46,7 @@ Contributors, please post a link to your test results here.
 | **Contributor Name** | **GitHub Profile** | **Test Solution** |
 | :---: | :---: | :---: |
 | *Vipul Kumar* | [Link](https://github.com/damnSuryansh) | [Link](https://github.com/damnSuryansh/gsoc-changepoint-detection) |
+- **Kai Zhang** || [GitHub Profile](https://github.com/KaiKz) || [Test Results (Easy, Medium, Hard)](https://github.com/KaiKz/changepoint/blob/gsoc-tests-deliverables/inst/gsoc/SUBMISSION_RESULTS.md) || [Medium PR](https://github.com/rkillick/changepoint/pull/87) || [Hard Test Package codebase](https://github.com/KaiKz/gsoc-envcpt-ar-wrapper)
 
 - **Pratik Bangerwa** | [GitHub Profile](https://github.com/Delta17920) | [Test Solutions](https://github.com/Delta17920/chngpoint)
 - **Arslan Batyrov** || [Profile](https://github.com/ArslanBatyrov) || [Test Results (Easy, Medium, Hard)](https://github.com/ArslanBatyrov/easy_test_changepoint) || [Hard Test Package codebase](https://github.com/ArslanBatyrov/hardTaskChangepoint)
