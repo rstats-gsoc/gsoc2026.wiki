@@ -147,3 +147,6 @@ Contributors, please post a link to your test results here.
 - Kathrina Elangbam:
   - Github Profile: [Profile Link](https://github.com/Kathrina-dev)
   - Test Solutions: [easy, medium & hard test](https://github.com/Kathrina-dev/nicheR-climate-explorer)
+- Vipul Kumar:
+  - Github Profile: [damnSuryansh](https://github.com/damnSuryansh)
+  - Test Solutions: [All Tests Solution](https://github.com/damnSuryansh/gsoc-nicher-shiny)
