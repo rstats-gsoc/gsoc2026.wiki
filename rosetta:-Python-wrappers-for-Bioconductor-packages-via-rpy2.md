@@ -94,3 +94,4 @@ Contributors, please contact mentors below after completing at least one of the 
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
+- Yu-Hsien Liu — Completed easy, medium, and hard tests: https://github.com/yushliu/rosetta-gsoc-tests
