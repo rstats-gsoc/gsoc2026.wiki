@@ -95,3 +95,4 @@ Contributors, please contact mentors below after completing at least one of the 
 
 Contributors, please post a link to your test results here.
 - Yu-Hsien Liu, [Solution](https://github.com/yushliu/rosetta-gsoc-tests)
+- Nicolas Minguez, [Results](https://github.com/nicominguez/rstats-gsoc-rosetta-tests)
