@@ -98,3 +98,4 @@ Contributors, please post a link to your test results here.
 - Nicolas Minguez, [Results](https://github.com/nicominguez/rstats-gsoc-rosetta-tests)
 - Vipul Kumar, [Solution](https://github.com/damnSuryansh/gsoc-rosetta-tests)
 - Mahfuza Humayra Mohona - [rosetta_tests](https://github.com/mhmohona/rosetta_gsoc_tests)
+- Catherine Chi Chung, [rosetta_tests](https://github.com/usacchung/Rosetta-Test-Implementation)
