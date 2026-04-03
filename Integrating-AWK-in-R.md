@@ -104,7 +104,7 @@ Contributors, please post a link to your test results here.
 * Paresh Madav | [Github](https://github.com/paresh0805) | [Test Solutions](https://github.com/paresh0805/awk-r-integration-gsoc)
 * Vaibhav Manihar, [Profile](https://github.com/vai-man), [Test Solutions](https://github.com/Vai-Man/awk-tests)
 * Akshat Maurya | [**Github**](https://github.com/akshat09867) | [**test-results**](https://github.com/akshat09867/awkreader-tests)
-* Kushal Chhajed | easy Task [Rendered Live Report](https://kushjchhajed15-creator.github.io/awk_Gsoc26/AWK_easy.html) | [GitHub Repository](https://github.com/kushjchhajed15-creator/awk_Gsoc26)
+* Kushal Chhajed | easy Task [Rendered Live Report](https://kushjchhajed15-creator.github.io/awk_Gsoc26/AWK_easy.html) | [GitHub Repository](https://github.com/kushjchhajed15-creator/awk_Gsoc26), Medium Task  [Rendered Live Report]( https://kushjchhajed15-creator.github.io/AWK_Gsoc_med/AWK_medium) | [GitHub Repository](https://github.com/kushjchhajed15-creator/AWK_Gsoc_med), Hard Task [Live Report](  https://kushjchhajed15-creator.github.io/AWK_Gsoc_hard/AWK_hard.html) | [GitHub Repository](https://github.com/kushjchhajed15-creator/AWK_Gsoc_hard)
 * Ignacio Garbayo | [Github](https://github.com/igarbayo) | [Test Solutions](https://github.com/igarbayo/awkr-tests)
 
 
