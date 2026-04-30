@@ -65,4 +65,3 @@ Contributors, please post a link to your test results here.
 - **Pratik Bangerwa**, [GitHub Profile](https://github.com/Delta17920), [Test Results](https://github.com/Delta17920/mlr3) 
 - Huy Nhat Minh Nguyen | [Github](https://github.com/sleepysnorlax05) | [Solutions for all 3 tests](https://github.com/sleepysnorlax05/mlr3changepoint)
 - **Mihlalidataweb** | [GitHub Profile](https://github.com/Mihlalidataweb) | [mlr3changepoint Solution](https://github.com/Mihlalidataweb/mlr3changepoint)
-- **sommeraxe** | [GitHub](https://github.com/sommeraxe) | [solutions](https://github.com/sommeraxe/mlr3changepointgsoc2026)
