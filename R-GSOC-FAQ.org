@@ -29,8 +29,9 @@ Note that you are still responsible for all the code that you produce and you sh
 
 GSOC contributors are encouraged to write a blog about their project.
 In May 2026, Toby Hocking presented a webinar about how to do that.
-Video recording: https://youtu.be/W8ZqRq5TzPk
-Slides: https://docs.google.com/presentation/d/1JxfQnova7WlVuIyVXVNIAfogrqodBOx5kMWwj7DUiJg
+
+- [[https://youtu.be/W8ZqRq5TzPk][Video recording]].
+- [[https://docs.google.com/presentation/d/1JxfQnova7WlVuIyVXVNIAfogrqodBOx5kMWwj7DUiJg][Slides]]
 
 ** What is new since 2022?
 
