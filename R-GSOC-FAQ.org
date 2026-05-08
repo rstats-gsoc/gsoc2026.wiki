@@ -25,6 +25,13 @@ So that you can confirm with them that they are OK with AI being used for the pr
 In general, we would appreciate if you disclosed to your mentor, and also on opened PRs if and how you used AI for generating code.
 Note that you are still responsible for all the code that you produce and you should understand how it works.
 
+** How to create a blog?
+
+GSOC contributors are encouraged to write a blog about their project.
+In May 2026, Toby Hocking presented a webinar about how to do that.
+Video recording: https://youtu.be/W8ZqRq5TzPk
+Slides: https://docs.google.com/presentation/d/1JxfQnova7WlVuIyVXVNIAfogrqodBOx5kMWwj7DUiJg
+
 ** What is new since 2022?
 
 - Students are now called contributors.
