@@ -25,6 +25,8 @@ So that you can confirm with them that they are OK with AI being used for the pr
 In general, we would appreciate if you disclosed to your mentor, and also on opened PRs if and how you used AI for generating code.
 Note that you are still responsible for all the code that you produce and you should understand how it works.
 
+Projects should consider writing a policy document [[https://github.com/torvalds/linux/blob/master/Documentation/process/coding-assistants.rst][as in Linux]].
+
 ** How to create a blog?
 
 GSOC contributors are encouraged to write a blog about their project.
