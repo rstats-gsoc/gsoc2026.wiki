@@ -54,7 +54,7 @@ Contributors, please post a link to your test results here.
 - Vaibhav Manihar, [Github](https://github.com/vai-man), [Test Results](https://github.com/Vai-Man/jsf-tests)
 - shayna khan,[Github]https://github.com/shaynakhan019-sudo/jsf, [test solutions] https://github.com/shaynakhan019-sudo/jsf
 - Jagna Wnuk,[Test Solution Easy](https://github.com/foggy-froggie/jsf), [Test Solution Medium, Hard](https://github.com/foggy-froggie/BnDSimulation) 
-- Ky Nguyen | [Easy test: Quarto predator–prey example](https://github.com/kynguyen041/jsf/blob/docs/add-quarto-example/example.qmd)
+- Ky Nguyen | [GitHub](https://github.com/kynguyen041)|[Easy test: Quarto predator–prey example](https://github.com/kynguyen041/jsf/blob/docs/add-quarto-example/example.qmd)
 <img width="640" height="480" alt="birth_death_plot" src="https://github.com/user-attachments/assets/36de4b90-0c60-46e5-ab30-cc211a81bce9" />
 
 
